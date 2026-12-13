@@ -1,0 +1,7 @@
+temporal_class,assigned_color,valid_color
+Early,#0072B2,TRUE
+Persistent,#009E73,TRUE
+Late,#D55E00,TRUE
+Transient,#E69F00,TRUE
+Accumulative,#CC79A7,TRUE
+Mixed / other,#4D4D4D,TRUE

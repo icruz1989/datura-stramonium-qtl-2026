@@ -1,0 +1,13 @@
+{
+  "mode": "genome",
+  "permutation_scope": "primary-qtl",
+  "genome_scan_permutations": 1000,
+  "plant_trait": {
+    "seed": 260804,
+    "cores": 2
+  },
+  "herbivore": {
+    "seed": 260805,
+    "cores": 6
+  }
+}

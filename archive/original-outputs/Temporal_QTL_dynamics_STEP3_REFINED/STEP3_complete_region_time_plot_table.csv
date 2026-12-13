@@ -1,0 +1,61 @@
+row_id,time_label,cluster_id,chr,category,display_label,main_temporal_class,temporal_detail,time_order,time_type,n_traits,traits,peak_positions_cm,row_factor,time_factor
+Damage|||TOPREGION_5|||11,AUC,TOPREGION_5,11,Damage,TOPREGION_5 (LG11),Accumulative,AUC only,10000,AUC,1,damage_AUC_logit,31.897,Damage|||TOPREGION_5|||11,AUC
+Damage|||TOPREGION_5|||11,Day 15,TOPREGION_5,11,Damage,TOPREGION_5 (LG11),Accumulative,AUC only,15,Direct,0,"","",Damage|||TOPREGION_5|||11,Day 15
+Damage|||TOPREGION_5|||11,Day 30,TOPREGION_5,11,Damage,TOPREGION_5 (LG11),Accumulative,AUC only,30,Direct,0,"","",Damage|||TOPREGION_5|||11,Day 30
+Damage|||TOPREGION_5|||11,Day 45,TOPREGION_5,11,Damage,TOPREGION_5 (LG11),Accumulative,AUC only,45,Direct,0,"","",Damage|||TOPREGION_5|||11,Day 45
+Herbivores|||TOPREGION_11|||3,AUC,TOPREGION_11,3,Herbivores,TOPREGION_11 (LG3),Transient,Day 30,10000,AUC,0,"","",Herbivores|||TOPREGION_11|||3,AUC
+Herbivores|||TOPREGION_11|||3,Day 15,TOPREGION_11,3,Herbivores,TOPREGION_11 (LG3),Transient,Day 30,15,Direct,0,"","",Herbivores|||TOPREGION_11|||3,Day 15
+Herbivores|||TOPREGION_11|||3,Day 30,TOPREGION_11,3,Herbivores,TOPREGION_11 (LG3),Transient,Day 30,30,Direct,1,log1p_adult_ld_30,5.42,Herbivores|||TOPREGION_11|||3,Day 30
+Herbivores|||TOPREGION_11|||3,Day 45,TOPREGION_11,3,Herbivores,TOPREGION_11 (LG3),Transient,Day 30,45,Direct,0,"","",Herbivores|||TOPREGION_11|||3,Day 45
+Herbivores|||TOPREGION_16|||6,AUC,TOPREGION_16,6,Herbivores,TOPREGION_16 (LG6),Early,Day 15,10000,AUC,0,"","",Herbivores|||TOPREGION_16|||6,AUC
+Herbivores|||TOPREGION_16|||6,Day 15,TOPREGION_16,6,Herbivores,TOPREGION_16 (LG6),Early,Day 15,15,Direct,1,log1p_adult_ep_15,2.71,Herbivores|||TOPREGION_16|||6,Day 15
+Herbivores|||TOPREGION_16|||6,Day 30,TOPREGION_16,6,Herbivores,TOPREGION_16 (LG6),Early,Day 15,30,Direct,0,"","",Herbivores|||TOPREGION_16|||6,Day 30
+Herbivores|||TOPREGION_16|||6,Day 45,TOPREGION_16,6,Herbivores,TOPREGION_16 (LG6),Early,Day 15,45,Direct,0,"","",Herbivores|||TOPREGION_16|||6,Day 45
+Herbivores|||TOPREGION_18|||7,AUC,TOPREGION_18,7,Herbivores,TOPREGION_18 (LG7),Transient,Day 30,10000,AUC,0,"","",Herbivores|||TOPREGION_18|||7,AUC
+Herbivores|||TOPREGION_18|||7,Day 15,TOPREGION_18,7,Herbivores,TOPREGION_18 (LG7),Transient,Day 30,15,Direct,0,"","",Herbivores|||TOPREGION_18|||7,Day 15
+Herbivores|||TOPREGION_18|||7,Day 30,TOPREGION_18,7,Herbivores,TOPREGION_18 (LG7),Transient,Day 30,30,Direct,1,log1p_adult_ep_30,34.736,Herbivores|||TOPREGION_18|||7,Day 30
+Herbivores|||TOPREGION_18|||7,Day 45,TOPREGION_18,7,Herbivores,TOPREGION_18 (LG7),Transient,Day 30,45,Direct,0,"","",Herbivores|||TOPREGION_18|||7,Day 45
+Herbivores|||TOPREGION_19|||7,AUC,TOPREGION_19,7,Herbivores,TOPREGION_19 (LG7),Early,Day 15,10000,AUC,0,"","",Herbivores|||TOPREGION_19|||7,AUC
+Herbivores|||TOPREGION_19|||7,Day 15,TOPREGION_19,7,Herbivores,TOPREGION_19 (LG7),Early,Day 15,15,Direct,1,herbivore_pressure_15_zmean,53.485,Herbivores|||TOPREGION_19|||7,Day 15
+Herbivores|||TOPREGION_19|||7,Day 30,TOPREGION_19,7,Herbivores,TOPREGION_19 (LG7),Early,Day 15,30,Direct,0,"","",Herbivores|||TOPREGION_19|||7,Day 30
+Herbivores|||TOPREGION_19|||7,Day 45,TOPREGION_19,7,Herbivores,TOPREGION_19 (LG7),Early,Day 15,45,Direct,0,"","",Herbivores|||TOPREGION_19|||7,Day 45
+Herbivores|||TOPREGION_1|||1,AUC,TOPREGION_1,1,Herbivores,TOPREGION_1 (LG1),Late,Day 45,10000,AUC,0,"","",Herbivores|||TOPREGION_1|||1,AUC
+Herbivores|||TOPREGION_1|||1,Day 15,TOPREGION_1,1,Herbivores,TOPREGION_1 (LG1),Late,Day 45,15,Direct,0,"","",Herbivores|||TOPREGION_1|||1,Day 15
+Herbivores|||TOPREGION_1|||1,Day 30,TOPREGION_1,1,Herbivores,TOPREGION_1 (LG1),Late,Day 45,30,Direct,0,"","",Herbivores|||TOPREGION_1|||1,Day 30
+Herbivores|||TOPREGION_1|||1,Day 45,TOPREGION_1,1,Herbivores,TOPREGION_1 (LG1),Late,Day 45,45,Direct,1,log1p_adult_ep_45,6.826,Herbivores|||TOPREGION_1|||1,Day 45
+Herbivores|||TOPREGION_20|||7,AUC,TOPREGION_20,7,Herbivores,TOPREGION_20 (LG7),Early,Day 15,10000,AUC,0,"","",Herbivores|||TOPREGION_20|||7,AUC
+Herbivores|||TOPREGION_20|||7,Day 15,TOPREGION_20,7,Herbivores,TOPREGION_20 (LG7),Early,Day 15,15,Direct,2,log1p_adult_ld_15; log1p_adult_ts_15,63.525; 65.477,Herbivores|||TOPREGION_20|||7,Day 15
+Herbivores|||TOPREGION_20|||7,Day 30,TOPREGION_20,7,Herbivores,TOPREGION_20 (LG7),Early,Day 15,30,Direct,0,"","",Herbivores|||TOPREGION_20|||7,Day 30
+Herbivores|||TOPREGION_20|||7,Day 45,TOPREGION_20,7,Herbivores,TOPREGION_20 (LG7),Early,Day 15,45,Direct,0,"","",Herbivores|||TOPREGION_20|||7,Day 45
+Herbivores|||TOPREGION_21|||7,AUC,TOPREGION_21,7,Herbivores,TOPREGION_21 (LG7),Early,Day 15,10000,AUC,0,"","",Herbivores|||TOPREGION_21|||7,AUC
+Herbivores|||TOPREGION_21|||7,Day 15,TOPREGION_21,7,Herbivores,TOPREGION_21 (LG7),Early,Day 15,15,Direct,1,log1p_larva_ld_15,90,Herbivores|||TOPREGION_21|||7,Day 15
+Herbivores|||TOPREGION_21|||7,Day 30,TOPREGION_21,7,Herbivores,TOPREGION_21 (LG7),Early,Day 15,30,Direct,0,"","",Herbivores|||TOPREGION_21|||7,Day 30
+Herbivores|||TOPREGION_21|||7,Day 45,TOPREGION_21,7,Herbivores,TOPREGION_21 (LG7),Early,Day 15,45,Direct,0,"","",Herbivores|||TOPREGION_21|||7,Day 45
+Herbivores|||TOPREGION_22|||8,AUC,TOPREGION_22,8,Herbivores,TOPREGION_22 (LG8),Early,Day 15,10000,AUC,0,"","",Herbivores|||TOPREGION_22|||8,AUC
+Herbivores|||TOPREGION_22|||8,Day 15,TOPREGION_22,8,Herbivores,TOPREGION_22 (LG8),Early,Day 15,15,Direct,1,log1p_cluster_ld_15,32.794,Herbivores|||TOPREGION_22|||8,Day 15
+Herbivores|||TOPREGION_22|||8,Day 30,TOPREGION_22,8,Herbivores,TOPREGION_22 (LG8),Early,Day 15,30,Direct,0,"","",Herbivores|||TOPREGION_22|||8,Day 30
+Herbivores|||TOPREGION_22|||8,Day 45,TOPREGION_22,8,Herbivores,TOPREGION_22 (LG8),Early,Day 15,45,Direct,0,"","",Herbivores|||TOPREGION_22|||8,Day 45
+Herbivores|||TOPREGION_23|||8,AUC,TOPREGION_23,8,Herbivores,TOPREGION_23 (LG8),Transient,Day 30,10000,AUC,0,"","",Herbivores|||TOPREGION_23|||8,AUC
+Herbivores|||TOPREGION_23|||8,Day 15,TOPREGION_23,8,Herbivores,TOPREGION_23 (LG8),Transient,Day 30,15,Direct,0,"","",Herbivores|||TOPREGION_23|||8,Day 15
+Herbivores|||TOPREGION_23|||8,Day 30,TOPREGION_23,8,Herbivores,TOPREGION_23 (LG8),Transient,Day 30,30,Direct,2,herbivore_pressure_30_zmean; log1p_larva_ld_30,84.122; 94.246,Herbivores|||TOPREGION_23|||8,Day 30
+Herbivores|||TOPREGION_23|||8,Day 45,TOPREGION_23,8,Herbivores,TOPREGION_23 (LG8),Transient,Day 30,45,Direct,0,"","",Herbivores|||TOPREGION_23|||8,Day 45
+Herbivores|||TOPREGION_3|||10,AUC,TOPREGION_3,10,Herbivores,TOPREGION_3 (LG10),Transient,Day 30,10000,AUC,0,"","",Herbivores|||TOPREGION_3|||10,AUC
+Herbivores|||TOPREGION_3|||10,Day 15,TOPREGION_3,10,Herbivores,TOPREGION_3 (LG10),Transient,Day 30,15,Direct,0,"","",Herbivores|||TOPREGION_3|||10,Day 15
+Herbivores|||TOPREGION_3|||10,Day 30,TOPREGION_3,10,Herbivores,TOPREGION_3 (LG10),Transient,Day 30,30,Direct,1,log1p_cluster_ld_30,136,Herbivores|||TOPREGION_3|||10,Day 30
+Herbivores|||TOPREGION_3|||10,Day 45,TOPREGION_3,10,Herbivores,TOPREGION_3 (LG10),Transient,Day 30,45,Direct,0,"","",Herbivores|||TOPREGION_3|||10,Day 45
+Herbivores|||TOPREGION_5|||11,AUC,TOPREGION_5,11,Herbivores,TOPREGION_5 (LG11),Late,Day 45,10000,AUC,0,"","",Herbivores|||TOPREGION_5|||11,AUC
+Herbivores|||TOPREGION_5|||11,Day 15,TOPREGION_5,11,Herbivores,TOPREGION_5 (LG11),Late,Day 45,15,Direct,0,"","",Herbivores|||TOPREGION_5|||11,Day 15
+Herbivores|||TOPREGION_5|||11,Day 30,TOPREGION_5,11,Herbivores,TOPREGION_5 (LG11),Late,Day 45,30,Direct,0,"","",Herbivores|||TOPREGION_5|||11,Day 30
+Herbivores|||TOPREGION_5|||11,Day 45,TOPREGION_5,11,Herbivores,TOPREGION_5 (LG11),Late,Day 45,45,Direct,2,log1p_adult_ld_45; log1p_larva_ld_45,30.922; 38.533,Herbivores|||TOPREGION_5|||11,Day 45
+Herbivores|||TOPREGION_6|||11,AUC,TOPREGION_6,11,Herbivores,TOPREGION_6 (LG11),Late,Day 45,10000,AUC,0,"","",Herbivores|||TOPREGION_6|||11,AUC
+Herbivores|||TOPREGION_6|||11,Day 15,TOPREGION_6,11,Herbivores,TOPREGION_6 (LG11),Late,Day 45,15,Direct,0,"","",Herbivores|||TOPREGION_6|||11,Day 15
+Herbivores|||TOPREGION_6|||11,Day 30,TOPREGION_6,11,Herbivores,TOPREGION_6 (LG11),Late,Day 45,30,Direct,0,"","",Herbivores|||TOPREGION_6|||11,Day 30
+Herbivores|||TOPREGION_6|||11,Day 45,TOPREGION_6,11,Herbivores,TOPREGION_6 (LG11),Late,Day 45,45,Direct,3,herbivore_pressure_45_zmean; log1p_adult_ts_45; log1p_cluster_ld_45,56; 57; 62,Herbivores|||TOPREGION_6|||11,Day 45
+Herbivores|||TOPREGION_8|||12,AUC,TOPREGION_8,12,Herbivores,TOPREGION_8 (LG12),Transient,Day 30,10000,AUC,0,"","",Herbivores|||TOPREGION_8|||12,AUC
+Herbivores|||TOPREGION_8|||12,Day 15,TOPREGION_8,12,Herbivores,TOPREGION_8 (LG12),Transient,Day 30,15,Direct,0,"","",Herbivores|||TOPREGION_8|||12,Day 15
+Herbivores|||TOPREGION_8|||12,Day 30,TOPREGION_8,12,Herbivores,TOPREGION_8 (LG12),Transient,Day 30,30,Direct,1,log1p_adult_ts_30,102.579,Herbivores|||TOPREGION_8|||12,Day 30
+Herbivores|||TOPREGION_8|||12,Day 45,TOPREGION_8,12,Herbivores,TOPREGION_8 (LG12),Transient,Day 30,45,Direct,0,"","",Herbivores|||TOPREGION_8|||12,Day 45
+Resistance|||TOPREGION_5|||11,AUC,TOPREGION_5,11,Resistance,TOPREGION_5 (LG11),Accumulative,AUC only,10000,AUC,1,resistance_AUC_logit,31.897,Resistance|||TOPREGION_5|||11,AUC
+Resistance|||TOPREGION_5|||11,Day 15,TOPREGION_5,11,Resistance,TOPREGION_5 (LG11),Accumulative,AUC only,15,Direct,0,"","",Resistance|||TOPREGION_5|||11,Day 15
+Resistance|||TOPREGION_5|||11,Day 30,TOPREGION_5,11,Resistance,TOPREGION_5 (LG11),Accumulative,AUC only,30,Direct,0,"","",Resistance|||TOPREGION_5|||11,Day 30
+Resistance|||TOPREGION_5|||11,Day 45,TOPREGION_5,11,Resistance,TOPREGION_5 (LG11),Accumulative,AUC only,45,Direct,0,"","",Resistance|||TOPREGION_5|||11,Day 45

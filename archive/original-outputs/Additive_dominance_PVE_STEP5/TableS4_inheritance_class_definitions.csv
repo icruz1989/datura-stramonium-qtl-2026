@@ -1,0 +1,8 @@
+inheritance_class,operational_definition
+Approximately additive,AB lies within ±25% of the AA-BB difference around the homozygote midpoint
+TEO dominance,AB lies between AA and BB and is closer to AA (TEO)
+TIC dominance,AB lies between AA and BB and is closer to BB (TIC)
+Overdominance,AB exceeds the larger homozygote mean beyond the tolerance
+Underdominance,AB is below the smaller homozygote mean beyond the tolerance
+Weak homozygote contrast,Absolute BB-AA difference is < 0.1 phenotype SD
+Unclassified,One or more genotype means are unavailable

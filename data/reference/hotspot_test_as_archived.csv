@@ -1,0 +1,37 @@
+position_model,dependency_scheme,metric,metric_label,observed_value,null_mean,null_sd,null_median,null_q90,null_q95,null_q99,empirical_p,standardized_excess_z,significant,primary_model
+marker_anchors,derived_trait_blocks,max_n_peaks,Maximum QTL peaks per region,6,11.165,1.980951139413,12,13,13,13,0.991200879912009,-2.60733336488577,FALSE,FALSE
+marker_anchors,derived_trait_blocks,max_n_traits,Maximum named traits per region,6,11.165,1.980951139413,12,13,13,13,0.991200879912009,-2.60733336488577,FALSE,FALSE
+marker_anchors,derived_trait_blocks,max_n_trait_units,Maximum independent trait units per region,4,8.5832,1.49683058833691,9,10,10,10,0.999500049995001,-3.06193635786952,FALSE,FALSE
+marker_anchors,derived_trait_blocks,max_n_classes_raw,Maximum raw trait classes per region,4,4.7248,0.49121185745958,5,5,5,5,0.979302069793021,-1.47553441349823,FALSE,FALSE
+marker_anchors,derived_trait_blocks,max_n_modules,Maximum phenotype modules per region,3,3.7345,0.466080972736835,4,4,4,4,0.988901109889011,-1.57590642605941,FALSE,FALSE
+marker_anchors,derived_trait_blocks,max_n_datasets,Maximum datasets per region,2,2,0,2,2,2,2,1,,FALSE,FALSE
+marker_anchors,derived_trait_blocks,n_regions_ge2_units,Regions with ≥2 independent trait units,11,8.8643,1.54321860485358,9,11,11,13,0.139486051394861,1.38392577259178,FALSE,FALSE
+marker_anchors,derived_trait_blocks,n_multimodule_regions,Multimodule regions,7,5.7598,1.43447193453657,6,8,8,9,0.298070192980702,0.864569023722771,FALSE,FALSE
+marker_anchors,derived_trait_blocks,n_mixed_dataset_regions,Plant–herbivore mixed regions,5,4.077,1.21877788868776,4,6,6,7,0.361763823617638,0.757316003651641,FALSE,FALSE
+marker_anchors,independent_peaks,max_n_peaks,Maximum QTL peaks per region,6,11.6448,1.48366205225736,12,13,13,13,0.998300169983002,-3.80464000640277,FALSE,FALSE
+marker_anchors,independent_peaks,max_n_traits,Maximum named traits per region,6,11.6448,1.48366205225736,12,13,13,13,0.998300169983002,-3.80464000640277,FALSE,FALSE
+marker_anchors,independent_peaks,max_n_trait_units,Maximum independent trait units per region,4,9.2279,1.0266776498491,10,10,10,10,1,-5.09205591528012,FALSE,FALSE
+marker_anchors,independent_peaks,max_n_classes_raw,Maximum raw trait classes per region,4,4.7944,0.437433166069375,5,5,5,5,0.986201379862014,-1.81604885413286,FALSE,FALSE
+marker_anchors,independent_peaks,max_n_modules,Maximum phenotype modules per region,3,3.8106,0.403663144705383,4,4,4,4,0.995300469953005,-2.00811000615779,FALSE,FALSE
+marker_anchors,independent_peaks,max_n_datasets,Maximum datasets per region,2,2,0,2,2,2,2,1,,FALSE,FALSE
+marker_anchors,independent_peaks,n_regions_ge2_units,Regions with ≥2 independent trait units,11,9.5485,1.5454082239518,10,12,12,13,0.262973702629737,0.939234033767681,FALSE,FALSE
+marker_anchors,independent_peaks,n_multimodule_regions,Multimodule regions,7,6.5249,1.45677459108159,7,8,9,10,0.503549645035497,0.326131443332809,FALSE,FALSE
+marker_anchors,independent_peaks,n_mixed_dataset_regions,Plant–herbivore mixed regions,5,4.6252,1.23954774327607,5,6,7,8,0.534446555344466,0.302368345255844,FALSE,FALSE
+uniform_cM,derived_trait_blocks,max_n_peaks,Maximum QTL peaks per region,6,6.9473,1.97906906939554,7,10,11,12,0.737926207379262,-0.478659393271872,FALSE,TRUE
+uniform_cM,derived_trait_blocks,max_n_traits,Maximum named traits per region,6,6.9473,1.97906906939554,7,10,11,12,0.737926207379262,-0.478659393271872,FALSE,TRUE
+uniform_cM,derived_trait_blocks,max_n_trait_units,Maximum independent trait units per region,4,5.2971,1.48318966257101,5,7,8,9,0.931506849315068,-0.874534142687835,FALSE,TRUE
+uniform_cM,derived_trait_blocks,max_n_classes_raw,Maximum raw trait classes per region,4,4.0436,0.661016440244437,4,5,5,5,0.804419558044196,-0.0659590251399448,FALSE,TRUE
+uniform_cM,derived_trait_blocks,max_n_modules,Maximum phenotype modules per region,3,3.1102,0.598407694784181,3,4,4,4,0.87001299870013,-0.184155385969333,FALSE,TRUE
+uniform_cM,derived_trait_blocks,max_n_datasets,Maximum datasets per region,2,1.9994,0.024488772325231,2,2,2,2,0.999400059994001,0.0245010240624332,FALSE,TRUE
+uniform_cM,derived_trait_blocks,n_regions_ge2_units,Regions with ≥2 independent trait units,11,8.6107,1.67947240904913,9,11,11,12,0.130586941305869,1.42264915286864,FALSE,TRUE
+uniform_cM,derived_trait_blocks,n_multimodule_regions,Multimodule regions,7,5.5795,1.51291395686076,6,8,8,9,0.264173582641736,0.938916581183164,FALSE,TRUE
+uniform_cM,derived_trait_blocks,n_mixed_dataset_regions,Plant–herbivore mixed regions,5,4.0372,1.31848018528907,4,6,6,7,0.352264773522648,0.730234713226965,FALSE,TRUE
+uniform_cM,independent_peaks,max_n_peaks,Maximum QTL peaks per region,6,7.3604,2.10436562304832,7,10,11,13,0.7998200179982,-0.646465607069444,FALSE,FALSE
+uniform_cM,independent_peaks,max_n_traits,Maximum named traits per region,6,7.3604,2.10436562304832,7,10,11,13,0.7998200179982,-0.646465607069444,FALSE,FALSE
+uniform_cM,independent_peaks,max_n_trait_units,Maximum independent trait units per region,4,6.4003,1.57857818967262,6,9,9,10,0.994200579942006,-1.52054552362578,FALSE,FALSE
+uniform_cM,independent_peaks,max_n_classes_raw,Maximum raw trait classes per region,4,4.0858,0.692160580087354,4,5,5,5,0.805519448055195,-0.123959674197527,FALSE,FALSE
+uniform_cM,independent_peaks,max_n_modules,Maximum phenotype modules per region,3,3.3183,0.54352060813289,3,4,4,4,0.960803919608039,-0.585626368599764,FALSE,FALSE
+uniform_cM,independent_peaks,max_n_datasets,Maximum datasets per region,2,2,0,2,2,2,2,1,,FALSE,FALSE
+uniform_cM,independent_peaks,n_regions_ge2_units,Regions with ≥2 independent trait units,11,9.4668,1.72968116706345,9,12,12,13.663333333332,0.271772822717728,0.88640613611061,FALSE,FALSE
+uniform_cM,independent_peaks,n_multimodule_regions,Multimodule regions,7,6.4981,1.58146972612487,6,9,9,10,0.491550844915509,0.317363014738084,FALSE,FALSE
+uniform_cM,independent_peaks,n_mixed_dataset_regions,Plant–herbivore mixed regions,5,4.7071,1.37065585022134,5,6,7,8,0.551144885511449,0.213693320575477,FALSE,FALSE

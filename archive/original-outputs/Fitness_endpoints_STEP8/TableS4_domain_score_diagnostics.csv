@@ -1,0 +1,6 @@
+domain,score_name,n_component_traits,minimum_components_required,n_individuals_with_score
+Growth,growth_score,6,3,162
+Chemistry,chemistry_score,0,,0
+Herbivores,herbivores_score,19,10,162
+Damage,damage_score,1,1,162
+Resistance,resistance_score,0,,0

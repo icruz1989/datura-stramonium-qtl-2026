@@ -1,0 +1,102 @@
+table_scope,variable,definition,scale_or_unit,transformation,analysis_role,notes
+field workbook,plant_ID,Unique integer field plant identifier,integer,,Join key,Append _sorted to match genotype call IDs.
+field workbook,alt0,Initial height,cm,,Growth endpoint,Used for mean growth rate and height slope.
+field workbook,alt1,Height at S1 (15 days after transplanting),cm,Untransformed,Plant QTL trait,
+field workbook,alt2,Height at S2 (30 days after transplanting),cm,Untransformed,Plant QTL trait,
+field workbook,alt3,Height at S3 (45 days after transplanting),cm,Untransformed,Plant QTL trait,
+field workbook,alt4,Height at S4 (60 days after transplanting),cm,Untransformed,Plant QTL trait,
+field workbook,rgr,Mean height growth rate,cm per day,(alt4 - alt0) / 45,Plant QTL trait,Legacy name. The field workbook uses a 45-day denominator.
+field workbook,adult_ld_15,Lema daturaphila adults on foliage at S1 (day 15),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,adult_ld_30,Lema daturaphila adults on foliage at S2 (day 30),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,adult_ld_45,Lema daturaphila adults on foliage at S3 (day 45),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,tot_adult_ld,Lema daturaphila adult total across S1–S3,count,Workbook sum across S1–S3,Legacy field total,
+field workbook,adult_ep_15,Epitrix parvula adults on foliage at S1 (day 15),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,adult_ep_30,Epitrix parvula adults on foliage at S2 (day 30),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,adult_ep_45,Epitrix parvula adults on foliage at S3 (day 45),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,tot_adult_ep,Epitrix parvula adult total across S1–S3,count,Workbook sum across S1–S3,Legacy field total,
+field workbook,adult_ts_15,Trichobaris soror adults on foliage at S1 (day 15),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,adult_ts_30,Trichobaris soror adults on foliage at S2 (day 30),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,adult_ts_45,Trichobaris soror adults on foliage at S3 (day 45),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,adult_ts_fruits,Trichobaris soror larvae in fruits,count,log1p(count),Herbivore QTL trait,Legacy column name. The numeric-day adult_ts counts refer to adults on leaves. Missing values remain missing.
+field workbook,tot_adult_ts,Historical combined T. soror total,count,Sum of three adult censuses and larval count in fruits,Legacy field total,Excluded from the primary traits and herbivore load.
+field workbook,larva_ld_15,Lema daturaphila larvae on foliage at S1 (day 15),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,larva_ld_30,Lema daturaphila larvae on foliage at S2 (day 30),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,larva_ld_45,Lema daturaphila larvae on foliage at S3 (day 45),count,log1p(count),Herbivore QTL trait and load component,
+field workbook,tot_larva_ld,Lema daturaphila larval total across S1–S3,count,Sum S1–S3,Legacy field total,
+field workbook,tot_larva_ld_categories,Recorded L. daturaphila larval category,category code,,Legacy auxiliary field,Preserved in the workbook. Excluded from primary models.
+field workbook,cluster_ld_15,Lema daturaphila egg clusters on foliage at S1 (day 15),number of clusters,log1p(count),Herbivore QTL trait and load component,
+field workbook,cluster_ld_30,Lema daturaphila egg clusters on foliage at S2 (day 30),number of clusters,log1p(count),Herbivore QTL trait and load component,
+field workbook,cluster_ld45,Lema daturaphila egg clusters on foliage at S3 (day 45),number of clusters,log1p(count),Herbivore QTL trait and load component,Normalized to cluster_ld_45 in analysis CSVs.
+field workbook,tot_cluster_ld,Lema daturaphila egg-cluster total across S1–S3,count,Sum S1–S3,Legacy field total,
+field workbook,dam1,Foliar damage score at S1 (15 days after transplanting),percentage points on 0–100 scale,Adjusted logit,Plant QTL trait,
+field workbook,dam2,Foliar damage score at S2 (30 days after transplanting),percentage points on 0–100 scale,Adjusted logit,Plant QTL trait,
+field workbook,dam3,Foliar damage score at S3 (45 days after transplanting),percentage points on 0–100 scale,Adjusted logit,Plant QTL trait,
+field workbook,dam4,Foliar damage score at S4 (60 days after transplanting),percentage points on 0–100 scale,Adjusted logit,Plant QTL trait,
+field workbook,dam5,Foliar damage score at S5 (75 days after transplanting),percentage points on 0–100 scale,Adjusted logit,Plant QTL trait,Scores at S5 include 100% assigned to dead plants.
+field workbook,mean_average_2_3_4,Average damage at S2–S4,percentage,Workbook mean of dam2–dam4,Legacy field summary,
+field workbook,r1,Realized resistance at S1,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+field workbook,r2,Realized resistance at S2,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+field workbook,r3,Realized resistance at S3,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+field workbook,r4,Realized resistance at S4,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+field workbook,r5,Realized resistance at S5,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+field workbook,mean_resistance_2_3_4,Average resistance at S2–S4,percentage,Workbook mean of r2–r4,Legacy field summary,
+field workbook,ratio_3-hydroxy-6-tigloyloxytropane,3-hydroxy-6-tigloyloxytropane,Original workbook scale,log1p(value),Plant QTL trait,Workbook values are retained.
+field workbook,Ratio_anisodamine,Anisodamine,Original workbook scale,log1p(value),Plant QTL trait,Workbook values are retained.
+field workbook,ratio_atropine,Atropine,Original workbook scale,log1p(value),Plant QTL trait,Workbook values are retained.
+field workbook,ratio_triterpenoid,Triterpenoid,Original workbook scale,log1p(value),Plant QTL trait,Workbook values are retained.
+field workbook,ratio_scopolamine,Scopolamine,Original workbook scale,log1p(value),Plant QTL trait,Workbook values are retained.
+field workbook,ratio_phenylacetaldehyde,Phenylacetaldehyde,Original workbook scale,log1p(value),Plant QTL trait,Workbook values are retained.
+field workbook,ratio_pyrroline,Pyrroline,Original workbook scale,log1p(value),Plant QTL trait,Workbook values are retained.
+field workbook,tot_ratio_alkaloids,Total measured metabolite concentration,Original workbook scale,log1p(value),Plant QTL trait,Sum of seven measured compounds.
+field workbook,survival,Survival at S5,alive/dead/missing,"alive=1, dead=0, missing=NA",Fitness endpoint,
+field workbook,seeds,Total seed production at harvest,count,log1p(seeds) for seed-count QTL,Plant QTL trait and fitness endpoint,
+field workbook,wi_fitness,Relative seed production,ratio,seeds / 16.5,Plant QTL trait,Original and log1p scales scanned. The original scale contributes the retained TOPREGION 12 profile.
+field workbook,damage_observation,Number of damage observations recorded in the worksheet,count,,Legacy auxiliary field,
+computed,genotypes_ids,Genotype plant ID,character,,Join key,
+computed,height_slope,Linear slope across available heights alt0–alt4,cm per measurement interval,OLS slope across ordered indices 0–4,Plant QTL trait,
+computed,damage_AUC,Cumulative foliar damage by trapezoidal integration,percentage-point census intervals,Adjusted logit after scaling AUC to 0–100,Plant QTL trait,The S5 mortality scores are retained.
+computed,resistance_AUC,Cumulative realized resistance by trapezoidal integration,percentage-point census intervals,Adjusted logit after scaling AUC to 0–100,Plant QTL trait,
+computed,damage_slope,Linear slope of damage across S1–S5,percentage points per census interval,OLS slope across ordered indices 1–5,Plant QTL trait,The S5 mortality scores are retained.
+computed,survival_binary,Binary S5 survival,"0, 1 or missing",From recorded survival,Fitness endpoint,
+computed,damage_S5_assigned_due_to_death,Whether S5 damage was assigned due to mortality,logical,,Coding flag,
+computed,wi_fitness_log1p,Log-transformed relative seed production,log units,log1p(wi_fitness),Plant QTL trait,Retained in the archive for TOPREGION 4. Excluded from the 42-profile summary.
+computed,seeds_log1p,Log-transformed seed production,log units,log1p(seeds),Plant QTL trait,
+computed,herbivore_pressure_15_zmean,Composite herbivore load at S1 (day 15),mean of five z scores,Mean of census-specific component z[log1p(count)],Herbivore QTL trait,Requires all five components. The fruit larval count is separate.
+computed,herbivore_pressure_30_zmean,Composite herbivore load at S2 (day 30),mean of five z scores,Mean of census-specific component z[log1p(count)],Herbivore QTL trait,Requires all five components. The fruit larval count is separate.
+computed,herbivore_pressure_45_zmean,Composite herbivore load at S3 (day 45),mean of five z scores,Mean of census-specific component z[log1p(count)],Herbivore QTL trait,Requires all five components. The fruit larval count is separate.
+computed,dam1_logit,Foliar damage score at S1 (15 days after transplanting),adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,
+computed,dam2_logit,Foliar damage score at S2 (30 days after transplanting),adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,
+computed,dam3_logit,Foliar damage score at S3 (45 days after transplanting),adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,
+computed,dam4_logit,Foliar damage score at S4 (60 days after transplanting),adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,
+computed,dam5_logit,Foliar damage score at S5 (75 days after transplanting),adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,Scores at S5 include 100% assigned to dead plants.
+computed,r1_logit,Realized resistance at S1,adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+computed,r2_logit,Realized resistance at S2,adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+computed,r3_logit,Realized resistance at S3,adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+computed,r4_logit,Realized resistance at S4,adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+computed,r5_logit,Realized resistance at S5,adjusted logit,logit((x + 0.5) / 101),Plant QTL trait,Complementary to damage. Count damage/resistance once in profile summaries.
+computed,damage_AUC_logit,Cumulative foliar damage by trapezoidal integration,adjusted logit,logit((100*AUC/400 + 0.5) / 101),Plant QTL trait,
+computed,resistance_AUC_logit,Cumulative realized resistance by trapezoidal integration,adjusted logit,logit((100*AUC/400 + 0.5) / 101),Plant QTL trait,
+computed,log1p_ratio_3_hydroxy_6_tigloyloxytropane,3-hydroxy-6-tigloyloxytropane,log units,log1p(value),Plant QTL trait,Workbook values are retained.
+computed,log1p_Ratio_anisodamine,Anisodamine,log units,log1p(value),Plant QTL trait,Workbook values are retained.
+computed,log1p_ratio_atropine,Atropine,log units,log1p(value),Plant QTL trait,Workbook values are retained.
+computed,log1p_ratio_triterpenoid,Triterpenoid,log units,log1p(value),Plant QTL trait,Workbook values are retained.
+computed,log1p_ratio_scopolamine,Scopolamine,log units,log1p(value),Plant QTL trait,Workbook values are retained.
+computed,log1p_ratio_phenylacetaldehyde,Phenylacetaldehyde,log units,log1p(value),Plant QTL trait,Workbook values are retained.
+computed,log1p_ratio_pyrroline,Pyrroline,log units,log1p(value),Plant QTL trait,Workbook values are retained.
+computed,log1p_tot_ratio_alkaloids,Total measured metabolite concentration,log units,log1p(value),Plant QTL trait,Sum of seven measured compounds.
+computed,log1p_adult_ld_15,Lema daturaphila adults on foliage at S1 (day 15),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ld_30,Lema daturaphila adults on foliage at S2 (day 30),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ld_45,Lema daturaphila adults on foliage at S3 (day 45),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ep_15,Epitrix parvula adults on foliage at S1 (day 15),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ep_30,Epitrix parvula adults on foliage at S2 (day 30),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ep_45,Epitrix parvula adults on foliage at S3 (day 45),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ts_15,Trichobaris soror adults on foliage at S1 (day 15),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ts_30,Trichobaris soror adults on foliage at S2 (day 30),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ts_45,Trichobaris soror adults on foliage at S3 (day 45),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_adult_ts_fruits,Trichobaris soror larvae in fruits,log units,log1p(value),Herbivore QTL trait,Legacy column name. The numeric-day adult_ts counts refer to adults on leaves. Missing values remain missing.
+computed,log1p_larva_ld_15,Lema daturaphila larvae on foliage at S1 (day 15),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_larva_ld_30,Lema daturaphila larvae on foliage at S2 (day 30),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_larva_ld_45,Lema daturaphila larvae on foliage at S3 (day 45),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_cluster_ld_15,Lema daturaphila egg clusters on foliage at S1 (day 15),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_cluster_ld_30,Lema daturaphila egg clusters on foliage at S2 (day 30),log units,log1p(value),Herbivore QTL trait and load component,
+computed,log1p_cluster_ld_45,Lema daturaphila egg clusters on foliage at S3 (day 45),log units,log1p(value),Herbivore QTL trait and load component,Normalized to cluster_ld_45 in analysis CSVs.

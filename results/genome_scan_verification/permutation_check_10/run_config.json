@@ -1,0 +1,6 @@
+{
+  "mode": "genome",
+  "genome_scan_permutations": 10,
+  "genome_scan_cores": 3,
+  "purpose": "Test execution for all 49 phenotypes. Use the archived evidence for the manuscript."
+}

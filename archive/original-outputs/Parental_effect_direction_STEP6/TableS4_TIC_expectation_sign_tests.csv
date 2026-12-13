@@ -1,0 +1,5 @@
+trait_class,n_support,n_oppose,n_directional,proportion_support,binomial_p,binomial_q_BH
+Herbivores,4,13,17,0.235294117647059,0.049041748046875,0.1961669921875
+Fitness,2,1,3,0.666666666666667,1,1
+Damage,3,3,6,0.5,1,1
+Resistance,3,2,5,0.6,1,1

@@ -1,0 +1,45 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "field_records": 185,
+  "genotyped_plants": 163,
+  "matched_plants": 162,
+  "markers_retained": 19656,
+  "topregions": 23,
+  "retained_profiles": 42,
+  "inheritance_counts": {
+    "Approximately additive": 7,
+    "TEO dominance": 12,
+    "TIC dominance": 4,
+    "Overdominance": 15,
+    "Underdominance": 1,
+    "Weak homozygote contrast": 2,
+    "Unclassified": 1
+  },
+  "n_primary_fitness_models": 7,
+  "archived_significant_top_peaks_in_current_run": [
+    {
+      "trait": "herbivore_pressure_45_zmean",
+      "chr": 11,
+      "peak_cm": 56.0,
+      "lod": 4.05835894454585,
+      "evidence": "Genome-wide significant"
+    },
+    {
+      "trait": "dam1_logit",
+      "chr": 8,
+      "peak_cm": 93.266,
+      "lod": 3.9643862370622,
+      "evidence": "Genome-wide significant"
+    }
+  ],
+  "positional_p_upper": {
+    "max_traits_per_region": 0.8415158484151585,
+    "mixed_region_count": 0.30346965303469653
+  },
+  "n_scan_maxima": 49,
+  "max_abs_lod_delta": 2.111881939992344e-06,
+  "max_abs_position_delta_cm": 0.9769999999999968,
+  "regional_genotype_calls_and_non_calls_matched": 3749
+}

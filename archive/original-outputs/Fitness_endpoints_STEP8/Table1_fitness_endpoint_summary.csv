@@ -1,0 +1,13 @@
+statistic,value
+Total individuals,163
+Observed survival values,161
+Survivors,105
+Deaths,56
+Survival proportion,0.652173913043478
+Observed seed values,162
+Observed seed values among survivors,105
+Mean seeds among survivors,2.61637135457143
+Median seeds among survivors,2.63905733
+Zero-seed survivors,4
+Mean integrated observed reproductive success,1.70632914428571
+Median integrated observed reproductive success,1.945910149

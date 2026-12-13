@@ -1,0 +1,15 @@
+cluster_id,chr,n_trait_region_profiles,n_herbivore_channels,n_sampling_sessions,channels,periods,temporal_records
+TOPREGION_1,1,1,1,1,EP adults,S3,EP adults: S3
+TOPREGION_3,10,1,1,1,LD egg clusters,S2,LD egg clusters: S2
+TOPREGION_5,11,2,2,1,LD adults; LD larvae,S3,LD adults: S3; LD larvae: S3
+TOPREGION_6,11,3,3,1,Total herbivore load; LD egg clusters; TS adults,S3,Total herbivore load: S3; LD egg clusters: S3; TS adults: S3
+TOPREGION_7,12,1,1,0,TS adults,Fruits,TS adults: Fruits
+TOPREGION_8,12,1,1,1,TS adults,S2,TS adults: S2
+TOPREGION_11,3,1,1,1,LD adults,S2,LD adults: S2
+TOPREGION_16,6,1,1,1,EP adults,S1,EP adults: S1
+TOPREGION_18,7,1,1,1,EP adults,S2,EP adults: S2
+TOPREGION_19,7,1,1,1,Total herbivore load,S1,Total herbivore load: S1
+TOPREGION_20,7,2,2,1,LD adults; TS adults,S1,LD adults: S1; TS adults: S1
+TOPREGION_21,7,1,1,1,LD larvae,S1,LD larvae: S1
+TOPREGION_22,8,1,1,1,LD egg clusters,S1,LD egg clusters: S1
+TOPREGION_23,8,2,2,1,Total herbivore load; LD larvae,S2,Total herbivore load: S2; LD larvae: S2

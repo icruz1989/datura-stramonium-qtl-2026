@@ -1,0 +1,4 @@
+# Preserve checksums and the formatting of original inputs and author scripts.
+data/raw/** -text -whitespace
+data/reference/** -text -whitespace
+archive/** -text -whitespace

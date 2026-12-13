@@ -1,0 +1,19 @@
+category,main_temporal_class,N
+Herbivores,Early,5
+Herbivores,Persistent,0
+Herbivores,Late,3
+Herbivores,Transient,5
+Herbivores,Accumulative,0
+Herbivores,Mixed / other,0
+Damage,Early,0
+Damage,Persistent,0
+Damage,Late,0
+Damage,Transient,0
+Damage,Accumulative,1
+Damage,Mixed / other,0
+Resistance,Early,0
+Resistance,Persistent,0
+Resistance,Late,0
+Resistance,Transient,0
+Resistance,Accumulative,1
+Resistance,Mixed / other,0

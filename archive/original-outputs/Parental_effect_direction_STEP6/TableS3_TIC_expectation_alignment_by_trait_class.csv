@@ -1,0 +1,29 @@
+trait_class,expectation_status,N,n_all_effects,proportion
+Chemistry,Not directionally evaluated,8,8,1
+Chemistry,Opposes TIC expectation,0,8,0
+Chemistry,Supports TIC expectation,0,8,0
+Chemistry,Weak / near zero,0,8,0
+Damage,Not directionally evaluated,1,7,0.142857142857143
+Damage,Opposes TIC expectation,3,7,0.428571428571429
+Damage,Supports TIC expectation,3,7,0.428571428571429
+Damage,Weak / near zero,0,7,0
+Fitness,Not directionally evaluated,0,3,0
+Fitness,Opposes TIC expectation,1,3,0.333333333333333
+Fitness,Supports TIC expectation,2,3,0.666666666666667
+Fitness,Weak / near zero,0,3,0
+Growth,Not directionally evaluated,6,6,1
+Growth,Opposes TIC expectation,0,6,0
+Growth,Supports TIC expectation,0,6,0
+Growth,Weak / near zero,0,6,0
+Herbivores,Not directionally evaluated,0,19,0
+Herbivores,Opposes TIC expectation,13,19,0.68421052631579
+Herbivores,Supports TIC expectation,4,19,0.210526315789474
+Herbivores,Weak / near zero,2,19,0.105263157894737
+Other,Not directionally evaluated,0,0,
+Other,Opposes TIC expectation,0,0,
+Other,Supports TIC expectation,0,0,
+Other,Weak / near zero,0,0,
+Resistance,Not directionally evaluated,1,6,0.166666666666667
+Resistance,Opposes TIC expectation,2,6,0.333333333333333
+Resistance,Supports TIC expectation,3,6,0.5
+Resistance,Weak / near zero,0,6,0

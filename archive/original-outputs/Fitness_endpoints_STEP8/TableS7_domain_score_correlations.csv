@@ -1,0 +1,10 @@
+predictor_1,predictor_2,rho,domain_1,domain_2
+growth_score,growth_score,1,Growth,Growth
+herbivores_score,growth_score,0.686211471153444,Herbivores,Growth
+damage_score,growth_score,-0.441023129882262,Damage,Growth
+growth_score,herbivores_score,0.686211471153444,Growth,Herbivores
+herbivores_score,herbivores_score,1,Herbivores,Herbivores
+damage_score,herbivores_score,-0.389632916859767,Damage,Herbivores
+growth_score,damage_score,-0.441023129882262,Growth,Damage
+herbivores_score,damage_score,-0.389632916859767,Herbivores,Damage
+damage_score,damage_score,1,Damage,Damage

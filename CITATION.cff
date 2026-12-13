@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using these data and analyses."
+title: "Herbivore load and leaf damage in Datura stramonium have distinct genomic associations and contrasting links to reproduction"
+type: software
+authors:
+  - family-names: "De-la-Cruz"
+    given-names: "Ivan M."
+  - family-names: "Núñez-Farfán"
+    given-names: "Juan"
+keywords:
+  - Datura stramonium
+  - QTL mapping
+  - plant-herbivore interactions

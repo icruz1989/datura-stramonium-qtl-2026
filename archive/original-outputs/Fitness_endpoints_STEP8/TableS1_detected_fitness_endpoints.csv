@@ -1,0 +1,3 @@
+endpoint,detected_trait,coding_or_scale
+survival,survival_binary,numeric 0/1 retained
+seed production,seeds_log1p,continuous or transformed analytical phenotype

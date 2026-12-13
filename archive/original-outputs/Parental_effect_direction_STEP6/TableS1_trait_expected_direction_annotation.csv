@@ -1,0 +1,50 @@
+raw_trait,trait_class,expected_sign,expectation_label
+log1p_Ratio_anisodamine,Chemistry,,Chemistry ratio/PC: direction requires manual biological interpretation
+log1p_ratio_3_hydroxy_6_tigloyloxytropane,Chemistry,,Chemistry ratio/PC: direction requires manual biological interpretation
+log1p_ratio_atropine,Chemistry,,Chemistry ratio/PC: direction requires manual biological interpretation
+log1p_ratio_phenylacetaldehyde,Chemistry,,Chemistry ratio/PC: direction requires manual biological interpretation
+log1p_ratio_pyrroline,Chemistry,,Chemistry ratio/PC: direction requires manual biological interpretation
+log1p_ratio_scopolamine,Chemistry,,Chemistry ratio/PC: direction requires manual biological interpretation
+log1p_ratio_triterpenoid,Chemistry,,Chemistry ratio/PC: direction requires manual biological interpretation
+log1p_tot_ratio_alkaloids,Chemistry,,Chemistry ratio/PC: direction requires manual biological interpretation
+dam1_logit,Damage,-1,Lower damage expected for TIC
+dam2_logit,Damage,-1,Lower damage expected for TIC
+dam3_logit,Damage,-1,Lower damage expected for TIC
+dam4_logit,Damage,-1,Lower damage expected for TIC
+dam5_logit,Damage,-1,Lower damage expected for TIC
+damage_AUC_logit,Damage,-1,Lower damage expected for TIC
+damage_slope,Damage,-1,Lower damage expected for TIC
+seeds_log1p,Fitness,1,Higher fitness expected for TIC
+wi_fitness,Fitness,1,Higher fitness expected for TIC
+wi_fitness_log1p,Fitness,1,Higher fitness expected for TIC
+alt1,Growth,,Growth: no universal directional expectation assigned
+alt2,Growth,,Growth: no universal directional expectation assigned
+alt3,Growth,,Growth: no universal directional expectation assigned
+alt4,Growth,,Growth: no universal directional expectation assigned
+height_slope,Growth,,Growth: no universal directional expectation assigned
+rgr,Growth,,Growth: no universal directional expectation assigned
+herbivore_pressure_15_zmean,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+herbivore_pressure_30_zmean,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+herbivore_pressure_45_zmean,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ep_15,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ep_30,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ep_45,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ld_15,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ld_30,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ld_45,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ts_15,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ts_30,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ts_45,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_adult_ts_fruits,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_cluster_ld_15,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_cluster_ld_30,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_cluster_ld_45,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_larva_ld_15,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_larva_ld_30,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+log1p_larva_ld_45,Herbivores,-1,Lower herbivore abundance/pressure expected for TIC
+r1_logit,Resistance,1,Higher resistance expected for TIC
+r2_logit,Resistance,1,Higher resistance expected for TIC
+r3_logit,Resistance,1,Higher resistance expected for TIC
+r4_logit,Resistance,1,Higher resistance expected for TIC
+r5_logit,Resistance,1,Higher resistance expected for TIC
+resistance_AUC_logit,Resistance,1,Higher resistance expected for TIC

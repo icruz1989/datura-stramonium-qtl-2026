@@ -1,0 +1,16 @@
+cluster_id,chr,category,AUC,Day 15,Day 30,Day 45
+TOPREGION_1,1,Herbivores,0,0,0,1
+TOPREGION_11,3,Herbivores,0,0,1,0
+TOPREGION_16,6,Herbivores,0,1,0,0
+TOPREGION_18,7,Herbivores,0,0,1,0
+TOPREGION_19,7,Herbivores,0,1,0,0
+TOPREGION_20,7,Herbivores,0,2,0,0
+TOPREGION_21,7,Herbivores,0,1,0,0
+TOPREGION_22,8,Herbivores,0,1,0,0
+TOPREGION_23,8,Herbivores,0,0,2,0
+TOPREGION_3,10,Herbivores,0,0,1,0
+TOPREGION_5,11,Damage,1,0,0,0
+TOPREGION_5,11,Herbivores,0,0,0,2
+TOPREGION_5,11,Resistance,1,0,0,0
+TOPREGION_6,11,Herbivores,0,0,0,3
+TOPREGION_8,12,Herbivores,0,0,1,0

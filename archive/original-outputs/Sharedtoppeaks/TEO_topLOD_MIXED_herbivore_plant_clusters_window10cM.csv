@@ -1,0 +1,6 @@
+cluster_id,chr,region_start_cm,region_end_cm,region_width_cm,n_total_traits,n_herbivore_traits,n_plant_traits,trait_classes,herbivore_traits,plant_traits,max_lod,trait_with_max_lod,dataset_with_max_lod,mixed_herbivore_plant_cluster
+TOPREGION_3,10,133.655,136.0,2.344999999999999,3,1,2,chemistry;herbivore_pressure,log1p_cluster_ld_30,log1p_ratio_3_hydroxy_6_tigloyloxytropane;log1p_Ratio_anisodamine,2.85662243170498,log1p_ratio_3_hydroxy_6_tigloyloxytropane,plant_trait,True
+TOPREGION_5,11,30.922,38.533,7.611000000000001,6,2,4,damage;herbivore_pressure;resistance,log1p_larva_ld_45;log1p_adult_ld_45,dam4_logit;damage_AUC_logit;r4_logit;resistance_AUC_logit,3.21403112358389,dam4_logit,plant_trait,True
+TOPREGION_8,12,102.579,106.554,3.9750000000000085,3,1,2,growth_height;herbivore_pressure,log1p_adult_ts_30,alt2;alt3,2.88133911813442,alt2,plant_trait,True
+TOPREGION_20,7,63.525,73.055,9.530000000000008,3,2,1,chemistry;herbivore_pressure,log1p_adult_ts_15;log1p_adult_ld_15,log1p_ratio_atropine,2.32732480021438,log1p_ratio_atropine,plant_trait,True
+TOPREGION_23,8,84.122,94.246,10.123999999999995,4,2,2,damage;herbivore_pressure;resistance,herbivore_pressure_30_zmean;log1p_larva_ld_30,dam1_logit;r1_logit,3.96438595070077,dam1_logit,plant_trait,True

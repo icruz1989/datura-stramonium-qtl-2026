@@ -1,0 +1,7 @@
+Trait_class,n_effects,n_B_increases,n_B_decreases,n_weak_BB_AA,n_supports_TIC_expectation,n_opposes_TIC_expectation,n_not_evaluated,n_parental_dominance,n_any_nonadditive,median_BB_minus_AA_z,median_expectation_aligned_effect_z
+Herbivores,19,13,4,2,4,13,0,9,13,0.495259384268448,-0.495259384268448
+Growth,6,0,6,0,0,0,6,1,5,-0.371389463917034,
+Chemistry,8,4,4,0,0,0,8,0,6,-0.0167056394016985,
+Fitness,3,2,1,0,2,1,0,2,3,0.113658147839378,0.113658147839378
+Damage,7,3,3,0,3,3,1,5,6,0.187684331322758,-0.187684331322758
+Resistance,6,3,2,0,3,2,1,4,5,0.263783428663642,0.263783428663642

@@ -1,0 +1,10 @@
+concept,operational_definition
+B increases phenotype,BB-AA > 0.1 phenotype SD
+B decreases phenotype,BB-AA < -0.1 phenotype SD
+Weak / near zero,|BB-AA| <= 0.1 phenotype SD
+Supports TIC expectation,Effect follows the assigned TIC expectation: higher chemistry/resistance/fitness or lower herbivory/damage
+Opposes TIC expectation,Effect is opposite to the assigned TIC expectation
+Raw bidirectional region,Region contains at least one B-increasing and one B-decreasing phenotype effect
+Expectation-antagonistic region,Region contains at least one expectation-supporting and one expectation-opposing effect
+Parental dominance,Inheritance classified as TEO dominance or TIC dominance
+Any nonadditive inheritance,"Inheritance classified as TEO dominance, TIC dominance, overdominance, or underdominance"

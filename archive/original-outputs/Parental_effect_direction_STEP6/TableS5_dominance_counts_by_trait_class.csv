@@ -1,0 +1,7 @@
+trait_class,n_region_trait_effects,n_approximately_additive,n_TEO_dominance,n_TIC_dominance,n_overdominance,n_underdominance,n_parental_dominance,n_any_nonadditive,n_unique_regions_with_parental_dominance,n_unique_regions_with_any_nonadditivity
+Herbivores,19,4,6,3,3,1,9,13,7,11
+Growth,6,1,1,0,4,0,1,5,1,2
+Chemistry,8,2,0,0,6,0,0,6,0,5
+Fitness,3,0,1,1,1,0,2,3,2,3
+Damage,7,0,5,0,1,0,5,6,3,4
+Resistance,6,0,4,0,0,1,4,5,3,4

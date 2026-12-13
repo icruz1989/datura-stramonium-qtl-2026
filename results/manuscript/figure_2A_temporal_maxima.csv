@@ -1,0 +1,24 @@
+cluster_id,dataset,trait,chr,pos_cm,lod,trait_class,evidence,trait_group,retained_profile,position_band_start_cm,position_band_end_cm,n_datasets_in_region,census,channel
+TOPREGION_1,herbivore,log1p_adult_ep_45,1,6.826,1.90244259961947,herbivore_pressure,Below both thresholds,Herbivores,True,6.826,6.826,1,S3,E. parvula adults
+TOPREGION_11,herbivore,log1p_adult_ld_30,3,5.42,1.93093218617447,herbivore_pressure,Below both thresholds,Herbivores,True,5.42,5.42,1,S2,L. daturaphila adults
+TOPREGION_15,plant_trait,dam5_logit,5,88.864,3.19592878290692,damage,Suggestive,Damage,True,88.864,88.864,1,S5,Foliar damage
+TOPREGION_15,plant_trait,damage_slope,5,88.864,3.45189607294021,damage,Suggestive,Damage,True,88.864,88.864,1,Slope,Foliar damage
+TOPREGION_16,herbivore,log1p_adult_ep_15,6,2.71,1.78309671013778,herbivore_pressure,Below both thresholds,Herbivores,True,2.71,2.71,1,S1,E. parvula adults
+TOPREGION_17,plant_trait,dam2_logit,6,36.0,2.99827883972516,damage,Suggestive,Damage,True,36.0,36.0,1,S2,Foliar damage
+TOPREGION_18,herbivore,log1p_adult_ep_30,7,34.736,1.77788702031414,herbivore_pressure,Below both thresholds,Herbivores,True,34.736,34.736,1,S2,E. parvula adults
+TOPREGION_20,herbivore,log1p_adult_ts_15,7,63.525,1.16188026382793,herbivore_pressure,Below both thresholds,Herbivores,True,63.525,73.055,2,S1,T. soror adults
+TOPREGION_20,herbivore,log1p_adult_ld_15,7,65.477,1.50168661701763,herbivore_pressure,Below both thresholds,Herbivores,True,63.525,73.055,2,S1,L. daturaphila adults
+TOPREGION_21,herbivore,log1p_larva_ld_15,7,90.0,3.20568854039568,herbivore_pressure,Suggestive,Herbivores,True,90.0,90.0,1,S1,L. daturaphila larvae
+TOPREGION_22,herbivore,log1p_cluster_ld_15,8,32.794,1.56307339916805,herbivore_pressure,Below both thresholds,Herbivores,True,32.794,32.794,1,S1,L. daturaphila egg clusters
+TOPREGION_23,plant_trait,dam1_logit,8,93.266,3.96438595070077,damage,Genome-wide significant,Damage,True,84.122,94.246,2,S1,Foliar damage
+TOPREGION_23,herbivore,log1p_larva_ld_30,8,94.246,1.67893137964728,herbivore_pressure,Below both thresholds,Herbivores,True,84.122,94.246,2,S2,L. daturaphila larvae
+TOPREGION_3,herbivore,log1p_cluster_ld_30,10,136.0,1.57104192200376,herbivore_pressure,Below both thresholds,Herbivores,True,133.655,136.0,2,S2,L. daturaphila egg clusters
+TOPREGION_4,plant_trait,dam3_logit,11,7.929,1.50902149966225,damage,Below both thresholds,Damage,True,4.007,17.246,1,S3,Foliar damage
+TOPREGION_5,herbivore,log1p_larva_ld_45,11,30.922,2.19925650498562,herbivore_pressure,Below both thresholds,Herbivores,True,30.922,38.533,2,S3,L. daturaphila larvae
+TOPREGION_5,plant_trait,dam4_logit,11,31.897,3.21403112358389,damage,Suggestive,Damage,True,30.922,38.533,2,S4,Foliar damage
+TOPREGION_5,plant_trait,damage_AUC_logit,11,31.897,2.01352517320674,damage,Below both thresholds,Damage,True,30.922,38.533,2,AUC,Foliar damage
+TOPREGION_5,herbivore,log1p_adult_ld_45,11,38.533,1.63061956681391,herbivore_pressure,Below both thresholds,Herbivores,True,30.922,38.533,2,S3,L. daturaphila adults
+TOPREGION_6,herbivore,log1p_cluster_ld_45,11,57.0,4.84047937607356,herbivore_pressure,Suggestive,Herbivores,True,56.0,62.0,1,S3,L. daturaphila egg clusters
+TOPREGION_6,herbivore,log1p_adult_ts_45,11,62.0,2.08098821764052,herbivore_pressure,Below both thresholds,Herbivores,True,56.0,62.0,1,S3,T. soror adults
+TOPREGION_7,herbivore,log1p_adult_ts_fruits,12,67.0,1.49288089564718,herbivore_pressure,Below both thresholds,Herbivores,True,67.0,67.0,1,Fruits,T. soror larvae in fruits
+TOPREGION_8,herbivore,log1p_adult_ts_30,12,102.579,1.1870576692515,herbivore_pressure,Below both thresholds,Herbivores,True,102.579,106.554,2,S2,T. soror adults

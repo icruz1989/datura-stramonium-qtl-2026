@@ -1,0 +1,50 @@
+trait,category,time_label,time_order,time_type,is_temporal
+log1p_adult_ep_45,Herbivores,Day 45,45,Direct,TRUE
+alt4,Other,,,Unknown,FALSE
+height_slope,Other,,,Unknown,FALSE
+rgr,Other,,,Unknown,FALSE
+log1p_adult_ld_30,Herbivores,Day 30,30,Direct,TRUE
+wi_fitness,Other,,,Unknown,FALSE
+log1p_ratio_pyrroline,Other,,,Unknown,FALSE
+log1p_ratio_phenylacetaldehyde,Other,,,Unknown,FALSE
+log1p_ratio_triterpenoid,Other,,,Unknown,FALSE
+seeds_log1p,Other,,,Unknown,FALSE
+dam5_logit,Other,,,Unknown,FALSE
+damage_slope,Damage,,,Unknown,FALSE
+r5_logit,Other,,,Unknown,FALSE
+log1p_adult_ep_15,Herbivores,Day 15,15,Direct,TRUE
+dam2_logit,Other,,,Unknown,FALSE
+r2_logit,Other,,,Unknown,FALSE
+log1p_adult_ep_30,Herbivores,Day 30,30,Direct,TRUE
+herbivore_pressure_15_zmean,Herbivores,Day 15,15,Direct,TRUE
+log1p_tot_ratio_alkaloids,Other,,,Unknown,FALSE
+log1p_adult_ts_15,Herbivores,Day 15,15,Direct,TRUE
+log1p_adult_ld_15,Herbivores,Day 15,15,Direct,TRUE
+log1p_ratio_atropine,Other,,,Unknown,FALSE
+log1p_larva_ld_15,Herbivores,Day 15,15,Direct,TRUE
+log1p_cluster_ld_15,Herbivores,Day 15,15,Direct,TRUE
+herbivore_pressure_30_zmean,Herbivores,Day 30,30,Direct,TRUE
+dam1_logit,Other,,,Unknown,FALSE
+r1_logit,Other,,,Unknown,FALSE
+log1p_larva_ld_30,Herbivores,Day 30,30,Direct,TRUE
+log1p_ratio_3_hydroxy_6_tigloyloxytropane,Other,,,Unknown,FALSE
+log1p_Ratio_anisodamine,Other,,,Unknown,FALSE
+log1p_cluster_ld_30,Herbivores,Day 30,30,Direct,TRUE
+wi_fitness_log1p,Other,,,Unknown,FALSE
+dam3_logit,Other,,,Unknown,FALSE
+r3_logit,Other,,,Unknown,FALSE
+log1p_ratio_scopolamine,Other,,,Unknown,FALSE
+log1p_larva_ld_45,Herbivores,Day 45,45,Direct,TRUE
+dam4_logit,Other,,,Unknown,FALSE
+damage_AUC_logit,Damage,AUC,10000,AUC,TRUE
+r4_logit,Other,,,Unknown,FALSE
+resistance_AUC_logit,Resistance,AUC,10000,AUC,TRUE
+log1p_adult_ld_45,Herbivores,Day 45,45,Direct,TRUE
+herbivore_pressure_45_zmean,Herbivores,Day 45,45,Direct,TRUE
+log1p_cluster_ld_45,Herbivores,Day 45,45,Direct,TRUE
+log1p_adult_ts_45,Herbivores,Day 45,45,Direct,TRUE
+log1p_adult_ts_fruits,Herbivores,,,Unknown,FALSE
+log1p_adult_ts_30,Herbivores,Day 30,30,Direct,TRUE
+alt2,Other,,,Unknown,FALSE
+alt3,Other,,,Unknown,FALSE
+alt1,Other,,,Unknown,FALSE

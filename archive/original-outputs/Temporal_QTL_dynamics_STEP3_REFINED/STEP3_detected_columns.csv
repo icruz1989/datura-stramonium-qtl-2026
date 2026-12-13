@@ -1,0 +1,5 @@
+required_field,detected_column
+QTL region,cluster_id
+linkage group,chr
+trait,trait
+peak position,pos_cm

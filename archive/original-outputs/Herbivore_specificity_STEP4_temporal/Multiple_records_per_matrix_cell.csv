@@ -1,0 +1,1 @@
+cluster_id,chr,trait,dataset,trait_class,pos_cm,lod,domain,taxon,stage,time,herbivore_channel,trait_label,BB_minus_AA_z,direction_BB_vs_AA,genotype_pattern_z,effect_sign,channel,period,period_kind,effect_BB_AA,supplied_evidence,sig_cutoff,sugg_cutoff,record_id,evidence,evidence_source,row_y,cell_records,y_plot

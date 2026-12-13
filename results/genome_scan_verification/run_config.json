@@ -1,0 +1,5 @@
+{
+  "mode": "genome",
+  "genome_scan_permutations": 0,
+  "genome_scan_cores": 2
+}

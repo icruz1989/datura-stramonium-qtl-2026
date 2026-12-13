@@ -1,0 +1,27 @@
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: Debian GNU/Linux 13 (trixie)
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.1;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C
+
+time zone: Europe/Stockholm
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base
+
+other attached packages:
+[1] data.table_1.17.0 qtl2_0.46
+
+loaded via a namespace (and not attached):
+ [1] bit_4.6.0      compiler_4.5.0 fastmap_1.2.0  cli_3.6.4      parallel_4.5.0
+ [6] DBI_1.2.3      Rcpp_1.0.14    memoise_2.0.1  bit64_4.6.0-1  vctrs_0.6.5
+[11] RSQLite_2.3.9  cachem_1.1.0   blob_1.2.4     rlang_1.1.5

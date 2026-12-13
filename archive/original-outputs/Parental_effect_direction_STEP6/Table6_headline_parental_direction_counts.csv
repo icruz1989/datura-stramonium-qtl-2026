@@ -1,0 +1,13 @@
+statistic,value
+Number of region-trait effects,49
+Number where B increases phenotype,25
+Number where B decreases phenotype,20
+Number with weak BB-AA contrast,2
+Number supporting TIC biological expectation,12
+Number opposing TIC biological expectation,19
+Number not directionally evaluated,16
+Number with parental dominance,21
+Number with any nonadditive inheritance,38
+Unique QTL regions,23
+Regions with raw B-increase and B-decrease effects,8
+Regions with both expectation support and opposition,1

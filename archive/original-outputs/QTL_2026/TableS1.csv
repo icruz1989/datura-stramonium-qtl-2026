@@ -1,0 +1,49 @@
+Trait,Trait class,Mean,Median,SD
+Height slope,Growth,10.48504321,10.9,4.615910688
+RGR,Growth,0.989218107,1.032222222,0.46782755
+Height S1,Growth,11.02179012,11.95,2.976116087
+Height S2,Growth,15.74753086,16,4.604065185
+Height S3,Growth,26.84259259,26,8.269992193
+Height S4,Growth,51.69135802,54,20.93624868
+Anisodamine,Chemistry,15.3235516,15.26320481,0.938672551
+3-hydroxy-6-tigloyloxytropane,Chemistry,14.41019762,14.28341769,1.200086846
+Atropine,Chemistry,17.67361925,18.03810099,1.625461438
+Phenylacetaldehyde,Chemistry,16.0924961,16.06106616,1.115247227
+Pyrroline,Chemistry,16.85590262,17.09301114,1.167072553
+Scopolamine,Chemistry,16.65724301,16.54786948,0.928832982
+Triterpenoid,Chemistry,17.50239145,18.04312191,1.646241894
+Total alkaloids,Chemistry,19.02212143,19.09525667,0.897872038
+Total herbivore load S1,Herbivores,-4.94E-11,-0.06656687,0.572754562
+Total herbivore load S2,Herbivores,-1.85E-11,-0.033646336,0.578155439
+Total herbivore load S3,Herbivores,-1.98E-10,-0.166871659,0.643186659
+Adult Epitrix parvula S1,Herbivores,0.730469712,0.693147181,0.771168733
+Adult Epitrix parvula S2,Herbivores,0.713784694,0,0.824387374
+Adult Epitrix parvula S3,Herbivores,0.954589554,0,1.108136863
+Adult Lema daturaphila S1,Herbivores,0.159521894,0,0.412022278
+Adult Lema daturaphila S2,Herbivores,0.96328194,1.098612289,0.776104116
+Adult Lema daturaphila S3,Herbivores,0.163974475,0,0.406810567
+Adult Trichobaris soror S1,Herbivores,0.004278686,0,0.054458786
+Adult Trichobaris soror S2,Herbivores,0.1158532,0,0.291130154
+Adult Trichobaris soror S3,Herbivores,0.047065549,0,0.191220862
+Adults Trichobaris soror in fruits,Herbivores,1.066284073,1.098612289,1.090164797
+Eggs Lema daturaphila S1,Herbivores,0.874333562,0.693147181,0.871081448
+Eggs Lema daturaphila S2,Herbivores,1.189297687,1.242453325,0.865063049
+Eggs Lema daturaphila S3,Herbivores,0.021197452,0,0.269799515
+Larvae Lema daturaphila S1,Herbivores,0.876846754,0,1.391331081
+Larvae Lema daturaphila S2,Herbivores,1.33618701,0,1.599511065
+Larvae Lema daturaphila S3,Herbivores,1.286145312,0,1.626669104
+Damage S1,Damage / resistance,-4.249859733,-4.964840639,1.428876515
+Damage S2,Damage / resistance,-2.036684298,-1.777988935,1.692898985
+Damage S3,Damage / resistance,0.032740102,-0.2188862,2.688186634
+Damage S4,Damage / resistance,3.545732087,4.748998722,2.096710371
+Damage S5,Damage / resistance,1.458018715,-0.360282885,3.546586758
+Damage AUC,Damage / resistance,-0.14591689,-0.074292033,0.769185446
+Damage slope,Damage / resistance,17.57685185,15.45,9.74961254
+Resistance S1,Damage / resistance,4.249859733,4.964840639,1.428876515
+Resistance S2,Damage / resistance,2.036684298,1.777988935,1.692898985
+Resistance S3,Damage / resistance,-0.032740102,0.2188862,2.688186634
+Resistance S4,Damage / resistance,-3.545732087,-4.748998722,2.096710371
+Resistance S5,Damage / resistance,-1.458018715,0.360282885,3.546586758
+Resistance AUC,Damage / resistance,0.14591689,0.074292033,0.769185446
+Number of seeds,Fitness,1.695796248,1.945910149,1.561818461
+Relative fitness,Fitness,0.46273326,0.310154929,0.595764164

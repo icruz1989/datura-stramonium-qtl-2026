@@ -1,0 +1,3 @@
+trait,category,time_label,time_order,time_type,is_temporal
+damage_slope,Damage,,,Unknown,FALSE
+log1p_adult_ts_fruits,Herbivores,,,Unknown,FALSE

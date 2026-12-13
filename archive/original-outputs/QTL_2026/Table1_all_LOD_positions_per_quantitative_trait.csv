@@ -1,0 +1,51 @@
+Trait,Chromosome,Position,LOD score,Statistical evidence
+Height S1,2,11.637,2.499265713,Exploratory top-LOD signal
+Height S2,12,105.824,2.881339118,Genome-wide suggestive QTL
+Height S3,12,106.554,2.247147306,Exploratory top-LOD signal
+Height S4,2,77.041,2.009748312,Exploratory top-LOD signal
+RGR,2,77.041,2.210248559,Exploratory top-LOD signal
+Height slope,2,77.041,2.138738971,Exploratory top-LOD signal
+Damage S1,8,93.266,3.964385951,Genome-wide significant QTL
+Damage S2,6,36,2.99827884,Genome-wide suggestive QTL
+Damage S3,11,7.929,1.5090215,Exploratory top-LOD signal
+Damage S4,11,31.897,3.214031124,Genome-wide suggestive QTL
+Damage S5,5,88.864,3.195928783,Genome-wide suggestive QTL
+Resistance S1,8,93.266,3.964385951,Genome-wide significant QTL 
+Resistance S2,6,36,2.99827884,Genome-wide suggestive QTL
+Resistance S3,11,7.929,1.5090215,Exploratory top-LOD signal
+Resistance S4,11,31.897,3.214031124,Genome-wide suggestive QTL
+Resistance S5,5,88.864,3.195928783,Genome-wide suggestive QTL
+Damage AUC,11,31.897,2.013525173,Exploratory top-LOD signal
+Resistance AUC,11,31.897,2.013525173,Exploratory top-LOD signal
+Damage slope,5,88.864,3.451896073,Genome-wide suggestive QTL
+Damage slope,6,39,3.162236298,Genome-wide suggestive QTL
+3_hydroxy_6_tigloyloxytropane,10,133.655,2.856622432,Genome-wide suggestive QTL
+Anisodamine,10,135,2.489116848,Exploratory top-LOD signal
+Atropine,7,73.055,2.3273248,Exploratory top-LOD signal
+Triterpenoid,5,0,2.49531915,Exploratory top-LOD signal
+Scopolamine,11,17.246,2.44030323,Exploratory top-LOD signal
+Phenylacetaldehyde,5,0,2.575742799,Exploratory top-LOD signal
+Pyrroline,4,16,3.684246943,Genome-wide suggestive QTL
+Total alkaloids,10,37.003,2.326543406,Exploratory top-LOD signal
+Number of seeds,5,18.034,2.322402929,Exploratory top-LOD signal
+Relative fitness,4,11.381,2.416673472,Exploratory top-LOD signal
+Relative fitness,11,4.007,2.046760993,Exploratory top-LOD signal
+Adult Lema daturaphila S1,7,65.477,1.501686617,Exploratory top-LOD signal
+Adult Lema daturaphila S2,3,5.42,1.930932186,Exploratory top-LOD signal
+Adult Lema daturaphila S3,11,38.533,1.630619567,Exploratory top-LOD signal
+Adult Epitrix parvula S1,6,2.71,1.78309671,Exploratory top-LOD signal
+Adult Epitrix parvula S2,7,34.736,1.77788702,Exploratory top-LOD signal
+Adult Epitrix parvula S3,1,6.826,1.9024426,Exploratory top-LOD signal
+Adult Trichobaris soror S1,7,63.525,1.161880264,Exploratory top-LOD signal
+Adult Trichobaris soror S2,12,102.579,1.187057669,Exploratory top-LOD signal
+Adult Trichobaris soror S3,11,62,2.080988218,Exploratory top-LOD signal
+Larvae Trichobaris soror in fruits,12,67,1.492880896,Exploratory top-LOD signal
+Larvae Lema daturaphila S1,7,90,3.20568854,Genome-wide suggestive QTL
+Larvae Lema daturaphila S2,8,94.246,1.67893138,Exploratory top-LOD signal
+Larvae Lema daturaphila S3,11,30.922,2.199256505,Exploratory top-LOD signal
+Eggs Larvae Lema daturaphila S1,8,32.794,1.563073399,Exploratory top-LOD signal
+Eggs Larvae Lema daturaphila S2,10,136,1.571041922,Exploratory top-LOD signal
+Eggs Larvae Lema daturaphila S3,11,57,4.840479376,Genome-wide suggestive QTL
+Herbivore pressure S1,7,53.485,2.074469457,Exploratory top-LOD signal
+Herbivore pressure S2,8,84.122,1.773933314,Exploratory top-LOD signal
+Herbivore pressure S3,11,56,4.058358944,Genome-wide significant QTL

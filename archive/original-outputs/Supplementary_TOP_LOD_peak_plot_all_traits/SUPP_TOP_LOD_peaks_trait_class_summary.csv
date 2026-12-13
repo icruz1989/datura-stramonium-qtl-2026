@@ -1,0 +1,7 @@
+trait_class,trait_class_label,n_traits,traits,max_lod,trait_with_max_lod
+herbivore_pressure,Herbivore pressure,19,herbivore_pressure_15_zmean; herbivore_pressure_30_zmean; herbivore_pressure_45_zmean; log1p_adult_ep_15; log1p_adult_ep_30; log1p_adult_ep_45; log1p_adult_ld_15; log1p_adult_ld_30; log1p_adult_ld_45; log1p_adult_ts_15; log1p_adult_ts_30; log1p_adult_ts_45; log1p_adult_ts_fruits; log1p_cluster_ld_15; log1p_cluster_ld_30; log1p_cluster_ld_45; log1p_larva_ld_15; log1p_larva_ld_30; log1p_larva_ld_45,4.84047937607356,log1p_cluster_ld_45
+growth_height,Growth / height,6,alt1; alt2; alt3; alt4; height_slope; rgr,2.88133911813442,alt2
+fitness,Fitness,3,seeds_log1p; wi_fitness; wi_fitness_log1p,2.41667347197914,wi_fitness
+chemistry,Chemistry,8,log1p_ratio_3_hydroxy_6_tigloyloxytropane; log1p_Ratio_anisodamine; log1p_ratio_atropine; log1p_ratio_phenylacetaldehyde; log1p_ratio_pyrroline; log1p_ratio_scopolamine; log1p_ratio_triterpenoid; log1p_tot_ratio_alkaloids,3.68424694276336,log1p_ratio_pyrroline
+damage,Damage,7,dam1_logit; dam2_logit; dam3_logit; dam4_logit; dam5_logit; damage_AUC_logit; damage_slope,3.96438595070077,dam1_logit
+resistance,Resistance,6,r1_logit; r2_logit; r3_logit; r4_logit; r5_logit; resistance_AUC_logit,3.96438595070077,r1_logit

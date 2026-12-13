@@ -1,0 +1,16 @@
+cluster_id,chr,category,time_label,time_order,time_type,n_traits,traits,peak_positions_cm,presence
+TOPREGION_5,11,Damage,AUC,10000,AUC,1,damage_AUC_logit,31.897,1
+TOPREGION_1,1,Herbivores,Day 45,45,Direct,1,log1p_adult_ep_45,6.826,1
+TOPREGION_3,10,Herbivores,Day 30,30,Direct,1,log1p_cluster_ld_30,136,1
+TOPREGION_5,11,Herbivores,Day 45,45,Direct,2,log1p_adult_ld_45; log1p_larva_ld_45,30.922; 38.533,1
+TOPREGION_6,11,Herbivores,Day 45,45,Direct,3,herbivore_pressure_45_zmean; log1p_adult_ts_45; log1p_cluster_ld_45,56; 57; 62,1
+TOPREGION_8,12,Herbivores,Day 30,30,Direct,1,log1p_adult_ts_30,102.579,1
+TOPREGION_11,3,Herbivores,Day 30,30,Direct,1,log1p_adult_ld_30,5.42,1
+TOPREGION_16,6,Herbivores,Day 15,15,Direct,1,log1p_adult_ep_15,2.71,1
+TOPREGION_18,7,Herbivores,Day 30,30,Direct,1,log1p_adult_ep_30,34.736,1
+TOPREGION_19,7,Herbivores,Day 15,15,Direct,1,herbivore_pressure_15_zmean,53.485,1
+TOPREGION_20,7,Herbivores,Day 15,15,Direct,2,log1p_adult_ld_15; log1p_adult_ts_15,63.525; 65.477,1
+TOPREGION_21,7,Herbivores,Day 15,15,Direct,1,log1p_larva_ld_15,90,1
+TOPREGION_22,8,Herbivores,Day 15,15,Direct,1,log1p_cluster_ld_15,32.794,1
+TOPREGION_23,8,Herbivores,Day 30,30,Direct,2,herbivore_pressure_30_zmean; log1p_larva_ld_30,84.122; 94.246,1
+TOPREGION_5,11,Resistance,AUC,10000,AUC,1,resistance_AUC_logit,31.897,1

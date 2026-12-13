@@ -1,0 +1,6 @@
+category,temporal_pattern,N,total_pattern_count
+Herbivores,Day 30,5,5
+Herbivores,Day 15,5,5
+Herbivores,Day 45,3,3
+Damage,AUC,1,2
+Resistance,AUC,1,2

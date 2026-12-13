@@ -1,0 +1,11 @@
+required_field,detected_column
+region,cluster_id
+chromosome,chr
+trait,raw_trait
+trait_class,trait_class
+inheritance_class,inheritance_class
+PVE,PVE_percent
+LOD,peak_LOD
+position,peak_pos_cm
+BB_minus_AA_z,BB_minus_AA_z_recalculated
+additive_effect_z_fallback,additive_effect_z

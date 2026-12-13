@@ -1,0 +1,20 @@
+cluster_id,chr,channel,period,n_trait_region_profiles,trait_names
+TOPREGION_1,1,EP adults,S3,1,log1p_adult_ep_45
+TOPREGION_3,10,LD egg clusters,S2,1,log1p_cluster_ld_30
+TOPREGION_5,11,LD adults,S3,1,log1p_adult_ld_45
+TOPREGION_5,11,LD larvae,S3,1,log1p_larva_ld_45
+TOPREGION_6,11,Total herbivore load,S3,1,herbivore_pressure_45_zmean
+TOPREGION_6,11,LD egg clusters,S3,1,log1p_cluster_ld_45
+TOPREGION_6,11,TS adults,S3,1,log1p_adult_ts_45
+TOPREGION_7,12,TS adults,Fruits,1,log1p_adult_ts_fruits
+TOPREGION_8,12,TS adults,S2,1,log1p_adult_ts_30
+TOPREGION_11,3,LD adults,S2,1,log1p_adult_ld_30
+TOPREGION_16,6,EP adults,S1,1,log1p_adult_ep_15
+TOPREGION_18,7,EP adults,S2,1,log1p_adult_ep_30
+TOPREGION_19,7,Total herbivore load,S1,1,herbivore_pressure_15_zmean
+TOPREGION_20,7,LD adults,S1,1,log1p_adult_ld_15
+TOPREGION_20,7,TS adults,S1,1,log1p_adult_ts_15
+TOPREGION_21,7,LD larvae,S1,1,log1p_larva_ld_15
+TOPREGION_22,8,LD egg clusters,S1,1,log1p_cluster_ld_15
+TOPREGION_23,8,Total herbivore load,S2,1,herbivore_pressure_30_zmean
+TOPREGION_23,8,LD larvae,S2,1,log1p_larva_ld_30

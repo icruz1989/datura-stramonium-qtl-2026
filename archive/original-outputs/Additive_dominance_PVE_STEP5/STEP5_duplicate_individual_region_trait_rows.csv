@@ -1,0 +1,1 @@
+genotypes_ids,cluster_id,raw_trait,chr,chr_num,region_start_cm,region_end_cm,region_mid_cm,module_type,trait_class,trait_peak_pos_cm,trait_lod,phenotype,phenotype_z,module_genotype,max_genotype_probability,genotype_call_pass_minprob,requested_pos_cm,nearest_pos_cm,nearest_position_id,trait_class_original

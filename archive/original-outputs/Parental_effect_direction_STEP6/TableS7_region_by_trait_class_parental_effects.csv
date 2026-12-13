@@ -1,0 +1,37 @@
+cluster_id,chr,region_label,trait_class,n_effects,traits,median_BB_minus_AA_z,median_expectation_aligned_effect_z,n_support,n_oppose,n_weak,n_not_evaluated,n_parental_dominance,directional_consistency
+TOPREGION_1,1,TOPREGION_1 (LG1),Herbivores,1,log1p_adult_ep_45,0.399731935791177,-0.399731935791177,0,1,0,0,0,Opposes
+TOPREGION_9,2,TOPREGION_9 (LG2),Growth,1,alt1,-1.03874736684094,,0,0,0,1,0,Not evaluated
+TOPREGION_10,2,TOPREGION_10 (LG2),Growth,3,alt4; height_slope; rgr,-0.319905384220091,,0,0,0,3,0,Not evaluated
+TOPREGION_11,3,TOPREGION_11 (LG3),Herbivores,1,log1p_adult_ld_30,0.468198288397664,-0.468198288397664,0,1,0,0,0,Opposes
+TOPREGION_12,4,TOPREGION_12 (LG4),Chemistry,1,log1p_ratio_pyrroline,0.703412245570491,,0,0,0,1,0,Not evaluated
+TOPREGION_12,4,TOPREGION_12 (LG4),Fitness,1,wi_fitness,-0.397189551946513,-0.397189551946513,0,1,0,0,1,Opposes
+TOPREGION_13,5,TOPREGION_13 (LG5),Chemistry,2,log1p_ratio_phenylacetaldehyde; log1p_ratio_triterpenoid,-0.0167056394016985,,0,0,0,2,0,Not evaluated
+TOPREGION_14,5,TOPREGION_14 (LG5),Fitness,1,seeds_log1p,0.194269323277842,0.194269323277842,1,0,0,0,0,Supports
+TOPREGION_15,5,TOPREGION_15 (LG5),Damage,2,dam5_logit; damage_slope,0.652507469086535,-0.652507469086535,0,2,0,0,2,Opposes
+TOPREGION_15,5,TOPREGION_15 (LG5),Resistance,1,r5_logit,-0.639152091309159,-0.639152091309159,0,1,0,0,1,Opposes
+TOPREGION_16,6,TOPREGION_16 (LG6),Herbivores,1,log1p_adult_ep_15,0.495259384268448,-0.495259384268448,0,1,0,0,1,Opposes
+TOPREGION_17,6,TOPREGION_17 (LG6),Damage,1,dam2_logit,,,0,0,0,1,0,Not evaluated
+TOPREGION_17,6,TOPREGION_17 (LG6),Resistance,1,r2_logit,,,0,0,0,1,0,Not evaluated
+TOPREGION_18,7,TOPREGION_18 (LG7),Herbivores,1,log1p_adult_ep_30,-0.209060304925319,0.209060304925319,1,0,0,0,0,Supports
+TOPREGION_19,7,TOPREGION_19 (LG7),Herbivores,1,herbivore_pressure_15_zmean,0.663250868430323,-0.663250868430323,0,1,0,0,1,Opposes
+TOPREGION_20,7,TOPREGION_20 (LG7),Chemistry,1,log1p_ratio_atropine,-0.56737982296293,,0,0,0,1,0,Not evaluated
+TOPREGION_20,7,TOPREGION_20 (LG7),Herbivores,2,log1p_adult_ld_15; log1p_adult_ts_15,0.0699321596900185,-0.0699321596900185,0,1,1,0,1,Opposes
+TOPREGION_21,7,TOPREGION_21 (LG7),Herbivores,1,log1p_larva_ld_15,1.02516759526084,-1.02516759526084,0,1,0,0,0,Opposes
+TOPREGION_22,8,TOPREGION_22 (LG8),Herbivores,1,log1p_cluster_ld_15,-0.432764811681798,0.432764811681798,1,0,0,0,1,Supports
+TOPREGION_23,8,TOPREGION_23 (LG8),Herbivores,2,herbivore_pressure_30_zmean; log1p_larva_ld_30,0.228269069179744,-0.228269069179744,0,1,1,0,1,Opposes
+TOPREGION_23,8,TOPREGION_23 (LG8),Damage,1,dam1_logit,1.13593124392954,-1.13593124392954,0,1,0,0,1,Opposes
+TOPREGION_23,8,TOPREGION_23 (LG8),Resistance,1,r1_logit,-1.13593124392954,-1.13593124392954,0,1,0,0,1,Opposes
+TOPREGION_2,10,TOPREGION_2 (LG10),Chemistry,1,log1p_tot_ratio_alkaloids,-0.524263441910426,,0,0,0,1,0,Not evaluated
+TOPREGION_3,10,TOPREGION_3 (LG10),Chemistry,2,log1p_ratio_3_hydroxy_6_tigloyloxytropane; log1p_Ratio_anisodamine,0.863218724564104,,0,0,0,2,0,Not evaluated
+TOPREGION_3,10,TOPREGION_3 (LG10),Herbivores,1,log1p_cluster_ld_30,-0.632875480728786,0.632875480728786,1,0,0,0,0,Supports
+TOPREGION_4,11,TOPREGION_4 (LG11),Chemistry,1,log1p_ratio_scopolamine,-0.47635495593108,,0,0,0,1,0,Not evaluated
+TOPREGION_4,11,TOPREGION_4 (LG11),Damage,1,dam3_logit,-0.263783428663642,0.263783428663642,1,0,0,0,0,Supports
+TOPREGION_4,11,TOPREGION_4 (LG11),Resistance,1,r3_logit,0.263783428663642,0.263783428663642,1,0,0,0,0,Supports
+TOPREGION_4,11,TOPREGION_4 (LG11),Fitness,1,wi_fitness_log1p,0.113658147839378,0.113658147839378,1,0,0,0,1,Supports
+TOPREGION_5,11,TOPREGION_5 (LG11),Herbivores,2,log1p_adult_ld_45; log1p_larva_ld_45,0.6375085527136,-0.6375085527136,0,2,0,0,0,Opposes
+TOPREGION_5,11,TOPREGION_5 (LG11),Damage,2,dam4_logit; damage_AUC_logit,-0.670949261373469,0.670949261373469,2,0,0,0,2,Supports
+TOPREGION_5,11,TOPREGION_5 (LG11),Resistance,2,r4_logit; resistance_AUC_logit,0.670949261373469,0.670949261373469,2,0,0,0,2,Supports
+TOPREGION_6,11,TOPREGION_6 (LG11),Herbivores,3,herbivore_pressure_45_zmean; log1p_adult_ts_45; log1p_cluster_ld_45,3.70535720594344,-3.70535720594344,0,3,0,0,3,Opposes
+TOPREGION_7,12,TOPREGION_7 (LG12),Herbivores,1,log1p_adult_ts_fruits,1.44926254121357,-1.44926254121357,0,1,0,0,0,Opposes
+TOPREGION_8,12,TOPREGION_8 (LG12),Growth,2,alt2; alt3,-0.524217542804861,,0,0,0,2,1,Not evaluated
+TOPREGION_8,12,TOPREGION_8 (LG12),Herbivores,1,log1p_adult_ts_30,-0.383036998836488,0.383036998836488,1,0,0,0,1,Supports

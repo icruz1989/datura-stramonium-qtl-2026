@@ -1,0 +1,49 @@
+variable,definition,scale_or_unit,transformation,n,mean,median,sd,min,max
+height_slope,Linear slope across available heights alt0–alt4,cm per measurement interval,OLS slope across ordered indices 0–4,162,10.485043209876544,10.9,4.615910688325042,-1.42,22.27
+rgr,Mean height growth rate,cm per day,(alt4 - alt0) / 45,162,0.9892181069958847,1.0322222222222224,0.46782754963060164,-0.2111111111111111,2.2
+alt1,Height at S1 (15 days after transplanting),cm,Untransformed,162,11.021790123456789,11.95,2.9761160867629854,0.0,18.0
+alt2,Height at S2 (30 days after transplanting),cm,Untransformed,162,15.74753086419753,16.0,4.604065184785024,2.0,37.0
+alt3,Height at S3 (45 days after transplanting),cm,Untransformed,162,26.84259259259259,26.0,8.269992193253058,0.0,45.5
+alt4,Height at S4 (60 days after transplanting),cm,Untransformed,162,51.69135802469136,54.0,20.93624867791077,0.0,106.0
+ratio_3-hydroxy-6-tigloyloxytropane,3-hydroxy-6-tigloyloxytropane,Original workbook scale,log1p(value),142,3715116.186485916,1597020.145,5325148.242760687,146904.198,36160650.5
+Ratio_anisodamine,Anisodamine,Original workbook scale,log1p(value),143,7133158.382951049,4253295.18,8272689.249594183,627624.901,68728648.7
+ratio_atropine,Atropine,Original workbook scale,log1p(value),143,86419089.49425875,68209947.9,82809834.89129443,16826.6477,569228390.0
+ratio_triterpenoid,Triterpenoid,Original workbook scale,log1p(value),144,88982044.84831946,68553285.9,97849931.02943157,184690.517,576406271.0
+ratio_scopolamine,Scopolamine,Original workbook scale,log1p(value),143,26493220.406783216,15369097.8,28859908.845189217,2382486.29,198588933.0
+ratio_phenylacetaldehyde,Phenylacetaldehyde,Original workbook scale,log1p(value),143,18229069.365720283,9445661.11,25076976.851947695,311986.358,147267411.0
+ratio_pyrroline,Pyrroline,Original workbook scale,log1p(value),143,33202404.619139865,26509430.7,27306862.913728427,108568.808,148792584.0
+tot_ratio_alkaloids,Total measured metabolite concentration,Original workbook scale,log1p(value),144,262931692.36864588,196338772.9365,236863510.5335463,12537945.500000002,1370261796.8
+herbivore_pressure_15_zmean,Composite herbivore load at S1 (day 15),mean of five z scores,Mean of census-specific component z[log1p(count)],162,-3.0154205607103015e-17,-0.06656686954407609,0.5727545623726913,-0.609382939769757,3.161450062572322
+herbivore_pressure_30_zmean,Composite herbivore load at S2 (day 30),mean of five z scores,Mean of census-specific component z[log1p(count)],162,-1.7818394222379055e-17,-0.03364633599883597,0.5781554389417095,-0.9430276484787695,1.5703262455483729
+herbivore_pressure_45_zmean,Composite herbivore load at S3 (day 45),mean of five z scores,Mean of census-specific component z[log1p(count)],162,2.4671622769447922e-17,-0.16687165884927022,0.6431866585283322,-0.47597420351634023,4.062292836638665
+adult_ld_15,Lema daturaphila adults on foliage at S1 (day 15),count,log1p(count),162,0.3271604938271605,0.0,0.9832778678410748,0.0,6.0
+adult_ld_30,Lema daturaphila adults on foliage at S2 (day 30),count,log1p(count),162,2.5,2.0,2.737478551491459,0.0,16.0
+adult_ld_45,Lema daturaphila adults on foliage at S3 (day 45),count,log1p(count),162,0.3271604938271605,0.0,0.9958313541373279,0.0,9.0
+adult_ep_15,Epitrix parvula adults on foliage at S1 (day 15),count,log1p(count),162,1.8395061728395061,1.0,2.4994746783401354,0.0,13.0
+adult_ep_30,Epitrix parvula adults on foliage at S2 (day 30),count,log1p(count),162,1.9691358024691359,0.0,2.93071724947153,0.0,14.0
+adult_ep_45,Epitrix parvula adults on foliage at S3 (day 45),count,log1p(count),162,3.691358024691358,0.0,4.802023319183142,0.0,20.0
+adult_ts_15,Trichobaris soror adults on foliage at S1 (day 15),count,log1p(count),162,0.006172839506172839,0.0,0.07856742013183861,0.0,1.0
+adult_ts_30,Trichobaris soror adults on foliage at S2 (day 30),count,log1p(count),162,0.18518518518518517,0.0,0.5134492085075664,0.0,4.0
+adult_ts_45,Trichobaris soror adults on foliage at S3 (day 45),count,log1p(count),162,0.07407407407407407,0.0,0.3260064312812172,0.0,3.0
+adult_ts_fruits,Trichobaris soror larvae in fruits,count,log1p(count),55,4.236363636363636,2.0,5.965839906605422,0.0,23.0
+larva_ld_15,Lema daturaphila larvae on foliage at S1 (day 15),count,log1p(count),162,6.777777777777778,0.0,14.142574813669837,0.0,75.0
+larva_ld_30,Lema daturaphila larvae on foliage at S2 (day 30),count,log1p(count),162,12.518518518518519,0.0,22.32126307737132,0.0,127.0
+larva_ld_45,Lema daturaphila larvae on foliage at S3 (day 45),count,log1p(count),162,11.709876543209877,0.0,18.37588282368717,0.0,60.0
+cluster_ld_15,Lema daturaphila egg clusters on foliage at S1 (day 15),number of clusters,log1p(count),162,2.5123456790123457,1.0,3.261363610556283,0.0,17.0
+cluster_ld_30,Lema daturaphila egg clusters on foliage at S2 (day 30),number of clusters,log1p(count),162,3.6419753086419755,2.5,3.884380705495415,0.0,24.0
+cluster_ld_45,Lema daturaphila egg clusters on foliage at S3 (day 45),number of clusters,log1p(count),162,0.18518518518518517,0.0,2.3570226039551585,0.0,30.0
+dam1,Foliar damage score at S1 (15 days after transplanting),percentage points on 0–100 scale,Adjusted logit,162,3.945061728395062,0.2,9.987402328717366,0.0,58.0
+dam2,Foliar damage score at S2 (30 days after transplanting),percentage points on 0–100 scale,Adjusted logit,162,19.47098765432099,14.1,18.833417115879854,0.0,97.0
+dam3,Foliar damage score at S3 (45 days after transplanting),percentage points on 0–100 scale,Adjusted logit,162,49.29012345679013,44.5,36.97198571804028,0.0,100.0
+dam4,Foliar damage score at S4 (60 days after transplanting),percentage points on 0–100 scale,Adjusted logit,162,89.6604938271605,99.5,18.24749232503293,0.0,100.0
+dam5,Foliar damage score at S5 (75 days after transplanting),percentage points on 0–100 scale,Adjusted logit,162,56.73456790123457,41.0,41.51311896359298,0.0,100.0
+damage_AUC,Cumulative foliar damage by trapezoidal integration,percentage-point census intervals,Adjusted logit after scaling AUC to 0–100,162,188.76141975308641,192.5,62.03920201107151,0.0,327.15
+damage_slope,Linear slope of damage across S1–S5,percentage points per census interval,OLS slope across ordered indices 1–5,162,17.576851851851853,15.45,9.749612540300786,-2.9,30.0
+r1,Realized resistance at S1,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",162,96.05493827160495,99.8,9.987402328717366,42.0,100.0
+r2,Realized resistance at S2,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",162,80.52901234567902,85.9,18.833417115879854,3.0,100.0
+r3,Realized resistance at S3,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",162,50.70987654320987,55.5,36.97198571804028,0.0,100.0
+r4,Realized resistance at S4,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",162,10.339506172839506,0.5,18.24749232503293,0.0,100.0
+r5,Realized resistance at S5,percentage points on 0–100 scale,"100 - damage score, then adjusted logit",162,43.26543209876543,59.0,41.51311896359298,0.0,100.0
+resistance_AUC,Cumulative realized resistance by trapezoidal integration,percentage-point census intervals,Adjusted logit after scaling AUC to 0–100,162,211.23858024691359,207.5,62.03920201107151,72.85,400.0
+seeds,Total seed production at harvest,count,log1p(seeds) for seed-count QTL,162,17.691358024691358,6.0,43.091738619771995,0.0,357.0
+wi_fitness,Relative seed production,ratio,seeds / 16.5,162,1.072203516647961,0.36363636363636365,2.6116205224104236,0.0,21.636363636363637

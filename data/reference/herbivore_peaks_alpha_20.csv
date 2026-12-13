@@ -1,0 +1,4 @@
+"lodindex","lodcolumn","chr","pos","lod","ci_lo","ci_hi"
+11,"log1p_larva_ld_15","7",90,3.20568854039568,0,100.55
+16,"log1p_cluster_ld_45","11",57,4.84047937607356,38.533,81.06
+19,"herbivore_pressure_45_zmean","11",56,4.05835894430273,25.059,81.06

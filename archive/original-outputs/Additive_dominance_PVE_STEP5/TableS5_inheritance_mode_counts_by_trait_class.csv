@@ -1,0 +1,50 @@
+trait_class,inheritance_class,N
+Growth,Approximately additive,1
+Growth,TEO dominance,1
+Growth,TIC dominance,0
+Growth,Overdominance,4
+Growth,Underdominance,0
+Growth,Weak homozygote contrast,0
+Growth,Unclassified,0
+Chemistry,Approximately additive,2
+Chemistry,TEO dominance,0
+Chemistry,TIC dominance,0
+Chemistry,Overdominance,6
+Chemistry,Underdominance,0
+Chemistry,Weak homozygote contrast,0
+Chemistry,Unclassified,0
+Herbivores,Approximately additive,4
+Herbivores,TEO dominance,6
+Herbivores,TIC dominance,3
+Herbivores,Overdominance,3
+Herbivores,Underdominance,1
+Herbivores,Weak homozygote contrast,2
+Herbivores,Unclassified,0
+Damage,Approximately additive,0
+Damage,TEO dominance,5
+Damage,TIC dominance,0
+Damage,Overdominance,1
+Damage,Underdominance,0
+Damage,Weak homozygote contrast,0
+Damage,Unclassified,1
+Resistance,Approximately additive,0
+Resistance,TEO dominance,4
+Resistance,TIC dominance,0
+Resistance,Overdominance,0
+Resistance,Underdominance,1
+Resistance,Weak homozygote contrast,0
+Resistance,Unclassified,1
+Fitness,Approximately additive,0
+Fitness,TEO dominance,1
+Fitness,TIC dominance,1
+Fitness,Overdominance,1
+Fitness,Underdominance,0
+Fitness,Weak homozygote contrast,0
+Fitness,Unclassified,0
+Other,Approximately additive,0
+Other,TEO dominance,0
+Other,TIC dominance,0
+Other,Overdominance,0
+Other,Underdominance,0
+Other,Weak homozygote contrast,0
+Other,Unclassified,0

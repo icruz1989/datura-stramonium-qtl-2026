@@ -1,0 +1,50 @@
+peak_id,raw_trait,pretty_trait,trait_class,trait_class_label,qtl_source,chr,pos_cm,cumulative_pos_cm,lod
+P01,log1p_adult_ep_45,Adult Epitrix 45,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,1,6.826,6.826,1.90244259961947
+P02,alt1,alt1,growth_height,Growth / height,Plant-trait QTL pipeline,2,11.637,93.468,2.49926571262425
+P03,alt4,alt4,growth_height,Growth / height,Plant-trait QTL pipeline,2,77.041,158.872,2.0097483119034
+P04,height_slope,height slope,growth_height,Growth / height,Plant-trait QTL pipeline,2,77.041,158.872,2.13873897136652
+P05,rgr,rgr,growth_height,Growth / height,Plant-trait QTL pipeline,2,77.041,158.872,2.21024855861959
+P06,log1p_adult_ld_30,Adult Lema damage survey 30,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,3,5.42,180.192,1.93093218617447
+P07,wi_fitness,Relative fitness,fitness,Fitness,Plant-trait QTL pipeline,4,11.381,266.971,2.41667347197914
+P08,log1p_ratio_pyrroline,pyrroline,chemistry,Chemistry,Plant-trait QTL pipeline,4,16,271.59,3.68424694276336
+P09,log1p_ratio_phenylacetaldehyde,phenylacetaldehyde,chemistry,Chemistry,Plant-trait QTL pipeline,5,0,331.831,2.57574279906491
+P10,log1p_ratio_triterpenoid,triterpenoid,chemistry,Chemistry,Plant-trait QTL pipeline,5,0,331.831,2.49531914996674
+P11,seeds_log1p,seeds log1p,fitness,Fitness,Plant-trait QTL pipeline,5,18.034,349.865,2.32240292859743
+P12,dam5_logit,Damage S5,damage,Damage,Plant-trait QTL pipeline,5,88.864,420.695,3.19592878290692
+P13,damage_slope,damage slope,damage,Damage,Plant-trait QTL pipeline,5,88.864,420.695,3.45189607294021
+P14,r5_logit,Resistance S5,resistance,Resistance,Plant-trait QTL pipeline,5,88.864,420.695,3.19592878290692
+P15,log1p_adult_ep_15,Adult Epitrix 15,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,6,2.71,433.62,1.78309671013778
+P16,dam2_logit,Damage S2,damage,Damage,Plant-trait QTL pipeline,6,36,466.91,2.99827883972516
+P17,r2_logit,Resistance S2,resistance,Resistance,Plant-trait QTL pipeline,6,36,466.91,2.99827883972516
+P18,log1p_adult_ep_30,Adult Epitrix 30,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,7,34.736,544.841,1.77788702031414
+P19,herbivore_pressure_15_zmean,herbivore pressure 15,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,7,53.485,563.59,2.07446945714064
+P20,log1p_adult_ts_15,Adult Trichobaris 15,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,7,63.525,573.63,1.16188026382793
+P21,log1p_adult_ld_15,Adult Lema damage survey 15,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,7,65.477,575.582,1.50168661701763
+P22,log1p_ratio_atropine,atropine,chemistry,Chemistry,Plant-trait QTL pipeline,7,73.055,583.16,2.32732480021438
+P23,log1p_larva_ld_15,Larvae Lema 15,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,7,90,600.105,3.20568854039568
+P24,log1p_cluster_ld_15,Cluster Lema 15,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,8,32.794,651.449,1.56307339916805
+P25,herbivore_pressure_30_zmean,herbivore pressure 30,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,8,84.122,702.777,1.77393331369796
+P26,dam1_logit,Damage S1,damage,Damage,Plant-trait QTL pipeline,8,93.266,711.921,3.96438595070077
+P27,r1_logit,Resistance S1,resistance,Resistance,Plant-trait QTL pipeline,8,93.266,711.921,3.96438595070077
+P28,log1p_larva_ld_30,Larvae Lema 30,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,8,94.246,712.901,1.67893137964728
+P29,log1p_tot_ratio_alkaloids,tot alkaloids,chemistry,Chemistry,Plant-trait QTL pipeline,10,37.003,881.261,2.32654340605799
+P30,log1p_ratio_3_hydroxy_6_tigloyloxytropane,3 hydroxy 6 tigloyloxytropane,chemistry,Chemistry,Plant-trait QTL pipeline,10,133.655,977.913,2.85662243170498
+P31,log1p_Ratio_anisodamine,anisodamine,chemistry,Chemistry,Plant-trait QTL pipeline,10,135,979.258,2.48911684849964
+P32,log1p_cluster_ld_30,Cluster Lema 30,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,10,136,980.258,1.57104192200376
+P33,wi_fitness_log1p,Relative fitness log1p,fitness,Fitness,Plant-trait QTL pipeline,11,4.007,1038.119,2.04676099308097
+P34,dam3_logit,Damage S3,damage,Damage,Plant-trait QTL pipeline,11,7.929,1042.041,1.50902149966225
+P35,r3_logit,Resistance S3,resistance,Resistance,Plant-trait QTL pipeline,11,7.929,1042.041,1.50902149966225
+P36,log1p_ratio_scopolamine,scopolamine,chemistry,Chemistry,Plant-trait QTL pipeline,11,17.246,1051.358,2.44030322959878
+P37,log1p_larva_ld_45,Larvae Lema 45,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,11,30.922,1065.034,2.19925650498562
+P38,dam4_logit,Damage S4,damage,Damage,Plant-trait QTL pipeline,11,31.897,1066.009,3.21403112358389
+P39,damage_AUC_logit,damage AUC,damage,Damage,Plant-trait QTL pipeline,11,31.897,1066.009,2.01352517320674
+P40,r4_logit,Resistance S4,resistance,Resistance,Plant-trait QTL pipeline,11,31.897,1066.009,3.21403112358389
+P41,resistance_AUC_logit,resistance AUC,resistance,Resistance,Plant-trait QTL pipeline,11,31.897,1066.009,2.01352517320674
+P42,log1p_adult_ld_45,Adult Lema damage survey 45,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,11,38.533,1072.645,1.63061956681391
+P43,herbivore_pressure_45_zmean,herbivore pressure 45,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,11,56,1090.112,4.05835894430273
+P44,log1p_cluster_ld_45,Cluster Lema 45,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,11,57,1091.112,4.84047937607356
+P45,log1p_adult_ts_45,Adult Trichobaris 45,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,11,62,1096.112,2.08098821764052
+P46,log1p_adult_ts_fruits,Adult Trichobaris fruits,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,12,67,1192.62,1.49288089564718
+P47,log1p_adult_ts_30,Adult Trichobaris 30,herbivore_pressure,Herbivore pressure,Herbivore-pressure QTL pipeline,12,102.579,1228.199,1.1870576692515
+P48,alt2,alt2,growth_height,Growth / height,Plant-trait QTL pipeline,12,105.824,1231.444,2.88133911813442
+P49,alt3,alt3,growth_height,Growth / height,Plant-trait QTL pipeline,12,106.554,1232.174,2.2471473064191

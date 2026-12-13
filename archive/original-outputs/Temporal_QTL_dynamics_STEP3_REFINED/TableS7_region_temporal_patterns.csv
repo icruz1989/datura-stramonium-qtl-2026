@@ -1,0 +1,16 @@
+cluster_id,chr,category,temporal_pattern,n_detected_columns,main_temporal_class
+TOPREGION_1,1,Herbivores,Day 45,1,Late
+TOPREGION_11,3,Herbivores,Day 30,1,Transient
+TOPREGION_16,6,Herbivores,Day 15,1,Early
+TOPREGION_18,7,Herbivores,Day 30,1,Transient
+TOPREGION_19,7,Herbivores,Day 15,1,Early
+TOPREGION_20,7,Herbivores,Day 15,1,Early
+TOPREGION_21,7,Herbivores,Day 15,1,Early
+TOPREGION_22,8,Herbivores,Day 15,1,Early
+TOPREGION_23,8,Herbivores,Day 30,1,Transient
+TOPREGION_3,10,Herbivores,Day 30,1,Transient
+TOPREGION_5,11,Damage,AUC,1,Accumulative
+TOPREGION_5,11,Herbivores,Day 45,1,Late
+TOPREGION_5,11,Resistance,AUC,1,Accumulative
+TOPREGION_6,11,Herbivores,Day 45,1,Late
+TOPREGION_8,12,Herbivores,Day 30,1,Transient

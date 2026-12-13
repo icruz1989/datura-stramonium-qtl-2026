@@ -1,0 +1,3 @@
+overlap_type,herbivore_trait,herbivore_chr,herbivore_pos_cm,herbivore_lod,herbivore_ci_lo,herbivore_ci_hi,plant_trait,plant_trait_class,plant_pos_cm,plant_lod,plant_ci_lo,plant_ci_hi,center_distance_cm,overlap_start_cm,overlap_end_cm,overlap_width_cm
+suggestive_interval_overlap_alpha0.20,herbivore_pressure_45_zmean,11,56,4.05835894430273,25.059,81.06,dam4_logit,damage,31.897,3.21403112358389,25.059,34.35,24.103,25.059,34.35,9.291
+suggestive_interval_overlap_alpha0.20,herbivore_pressure_45_zmean,11,56,4.05835894430273,25.059,81.06,r4_logit,resistance,31.897,3.21403112358389,25.059,34.35,24.103,25.059,34.35,9.291

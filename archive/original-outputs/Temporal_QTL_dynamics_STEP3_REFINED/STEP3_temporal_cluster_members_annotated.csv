@@ -1,0 +1,21 @@
+trait,cluster_id,dataset,trait_class,chr,pos_cm,lod,category,time_label,time_order,time_type,is_temporal
+damage_AUC_logit,TOPREGION_5,plant_trait,damage,11,31.897,2.01352517320674,Damage,AUC,10000,AUC,TRUE
+herbivore_pressure_15_zmean,TOPREGION_19,herbivore,herbivore_pressure,7,53.485,2.07446945714064,Herbivores,Day 15,15,Direct,TRUE
+herbivore_pressure_30_zmean,TOPREGION_23,herbivore,herbivore_pressure,8,84.122,1.77393331369796,Herbivores,Day 30,30,Direct,TRUE
+herbivore_pressure_45_zmean,TOPREGION_6,herbivore,herbivore_pressure,11,56,4.05835894430273,Herbivores,Day 45,45,Direct,TRUE
+log1p_adult_ep_15,TOPREGION_16,herbivore,herbivore_pressure,6,2.71,1.78309671013778,Herbivores,Day 15,15,Direct,TRUE
+log1p_adult_ep_30,TOPREGION_18,herbivore,herbivore_pressure,7,34.736,1.77788702031414,Herbivores,Day 30,30,Direct,TRUE
+log1p_adult_ep_45,TOPREGION_1,herbivore,herbivore_pressure,1,6.826,1.90244259961947,Herbivores,Day 45,45,Direct,TRUE
+log1p_adult_ld_15,TOPREGION_20,herbivore,herbivore_pressure,7,65.477,1.50168661701763,Herbivores,Day 15,15,Direct,TRUE
+log1p_adult_ld_30,TOPREGION_11,herbivore,herbivore_pressure,3,5.42,1.93093218617447,Herbivores,Day 30,30,Direct,TRUE
+log1p_adult_ld_45,TOPREGION_5,herbivore,herbivore_pressure,11,38.533,1.63061956681391,Herbivores,Day 45,45,Direct,TRUE
+log1p_adult_ts_15,TOPREGION_20,herbivore,herbivore_pressure,7,63.525,1.16188026382793,Herbivores,Day 15,15,Direct,TRUE
+log1p_adult_ts_30,TOPREGION_8,herbivore,herbivore_pressure,12,102.579,1.1870576692515,Herbivores,Day 30,30,Direct,TRUE
+log1p_adult_ts_45,TOPREGION_6,herbivore,herbivore_pressure,11,62,2.08098821764052,Herbivores,Day 45,45,Direct,TRUE
+log1p_cluster_ld_15,TOPREGION_22,herbivore,herbivore_pressure,8,32.794,1.56307339916805,Herbivores,Day 15,15,Direct,TRUE
+log1p_cluster_ld_30,TOPREGION_3,herbivore,herbivore_pressure,10,136,1.57104192200376,Herbivores,Day 30,30,Direct,TRUE
+log1p_cluster_ld_45,TOPREGION_6,herbivore,herbivore_pressure,11,57,4.84047937607356,Herbivores,Day 45,45,Direct,TRUE
+log1p_larva_ld_15,TOPREGION_21,herbivore,herbivore_pressure,7,90,3.20568854039568,Herbivores,Day 15,15,Direct,TRUE
+log1p_larva_ld_30,TOPREGION_23,herbivore,herbivore_pressure,8,94.246,1.67893137964728,Herbivores,Day 30,30,Direct,TRUE
+log1p_larva_ld_45,TOPREGION_5,herbivore,herbivore_pressure,11,30.922,2.19925650498562,Herbivores,Day 45,45,Direct,TRUE
+resistance_AUC_logit,TOPREGION_5,plant_trait,resistance,11,31.897,2.01352517320674,Resistance,AUC,10000,AUC,TRUE

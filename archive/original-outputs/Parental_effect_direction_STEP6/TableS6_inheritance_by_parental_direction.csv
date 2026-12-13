@@ -1,0 +1,27 @@
+trait_class,raw_direction,inheritance_class,N
+Herbivores,B increases phenotype,Overdominance,2
+Growth,B decreases phenotype,Approximately additive,1
+Growth,B decreases phenotype,Overdominance,4
+Chemistry,B increases phenotype,Overdominance,2
+Fitness,B decreases phenotype,TIC dominance,1
+Chemistry,B decreases phenotype,Overdominance,4
+Fitness,B increases phenotype,Overdominance,1
+Damage,B increases phenotype,TEO dominance,3
+Resistance,B decreases phenotype,TEO dominance,2
+Herbivores,B increases phenotype,TIC dominance,3
+Damage,Effect unavailable,Unclassified,1
+Resistance,Effect unavailable,Unclassified,1
+Herbivores,B decreases phenotype,Overdominance,1
+Herbivores,B increases phenotype,TEO dominance,4
+Herbivores,Weak / near zero,Weak homozygote contrast,2
+Herbivores,B increases phenotype,Approximately additive,3
+Herbivores,B decreases phenotype,TEO dominance,2
+Chemistry,B increases phenotype,Approximately additive,2
+Herbivores,B decreases phenotype,Approximately additive,1
+Damage,B decreases phenotype,Overdominance,1
+Resistance,B increases phenotype,Underdominance,1
+Fitness,B increases phenotype,TEO dominance,1
+Damage,B decreases phenotype,TEO dominance,2
+Resistance,B increases phenotype,TEO dominance,2
+Herbivores,B increases phenotype,Underdominance,1
+Growth,B decreases phenotype,TEO dominance,1

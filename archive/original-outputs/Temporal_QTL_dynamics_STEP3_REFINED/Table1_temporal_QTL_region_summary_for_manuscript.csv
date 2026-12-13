@@ -1,0 +1,16 @@
+QTL_region,LG,phenotype_class,n_timepoints_direct,has_auc,detected_timepoints,temporal_class,temporal_detail,total_trait_hits,AUC,Day 15,Day 30,Day 45
+TOPREGION_1,1,Herbivores,1,FALSE,Day 45,Late,Day 45,1,0,0,0,1
+TOPREGION_11,3,Herbivores,1,FALSE,Day 30,Transient,Day 30,1,0,0,1,0
+TOPREGION_16,6,Herbivores,1,FALSE,Day 15,Early,Day 15,1,0,1,0,0
+TOPREGION_18,7,Herbivores,1,FALSE,Day 30,Transient,Day 30,1,0,0,1,0
+TOPREGION_19,7,Herbivores,1,FALSE,Day 15,Early,Day 15,1,0,1,0,0
+TOPREGION_20,7,Herbivores,1,FALSE,Day 15,Early,Day 15,2,0,2,0,0
+TOPREGION_21,7,Herbivores,1,FALSE,Day 15,Early,Day 15,1,0,1,0,0
+TOPREGION_22,8,Herbivores,1,FALSE,Day 15,Early,Day 15,1,0,1,0,0
+TOPREGION_23,8,Herbivores,1,FALSE,Day 30,Transient,Day 30,2,0,0,2,0
+TOPREGION_3,10,Herbivores,1,FALSE,Day 30,Transient,Day 30,1,0,0,1,0
+TOPREGION_5,11,Damage,0,TRUE,,Accumulative,AUC only,1,1,0,0,0
+TOPREGION_5,11,Herbivores,1,FALSE,Day 45,Late,Day 45,2,0,0,0,2
+TOPREGION_5,11,Resistance,0,TRUE,,Accumulative,AUC only,1,1,0,0,0
+TOPREGION_6,11,Herbivores,1,FALSE,Day 45,Late,Day 45,3,0,0,0,3
+TOPREGION_8,12,Herbivores,1,FALSE,Day 30,Transient,Day 30,1,0,0,1,0
