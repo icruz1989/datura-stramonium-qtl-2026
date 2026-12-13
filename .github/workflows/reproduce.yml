@@ -1,0 +1,48 @@
+name: Import verified Datura analysis
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/reproduce.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'icruz1989/datura-stramonium-qtl-2026'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Check source commit and extract only the reviewed archive
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = e79f35c09eaf555d3310692388edc91c81f7f961
+          echo '3f67b5b150083325dd84f1d2b555bb2cb355b6b30e1076a732160d4fb3319333  Datura_QTL_2026_reproducibility.zip' | sha256sum -c -
+          python3 - <<'PY'
+          import csv, hashlib, pathlib, subprocess, zipfile
+          files = {}
+          with zipfile.ZipFile('Datura_QTL_2026_reproducibility.zip') as src:
+              for item in src.infolist():
+                  path = pathlib.Path(item.filename).relative_to('datura-qtl-2026')
+                  assert not path.is_absolute() and not {'..', '.git', '.github'}.intersection(path.parts)
+                  assert not path.exists() or str(path) == 'README.md'
+                  assert str(path) not in files
+                  path.parent.mkdir(parents=True, exist_ok=True)
+                  files[str(path)] = src.read(item)
+                  path.write_bytes(files[str(path)])
+          assert len(files) == 260
+          with open('docs/source_manifest.csv', newline='') as handle:
+              for row in csv.DictReader(handle):
+                  assert hashlib.sha256(files[row['path']]).hexdigest() == row['sha256']
+          subprocess.run(['git', 'add', '-f', '--', *files], check=True)
+          for path, data in files.items():
+              assert subprocess.check_output(['git', 'show', ':' + path]) == data, path
+          print('Verified all 260 staged files against the source archive.')
+          PY
+      - name: Publish data, scripts, documentation and checked results on main
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish the complete Datura QTL analysis, data, documentation and reference results'
+          git push origin HEAD:main
