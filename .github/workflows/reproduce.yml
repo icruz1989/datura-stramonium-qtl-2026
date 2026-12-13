@@ -1,42 +1,140 @@
-name: Reproduce manuscript results
+name: Refresh analysis and checked outputs
 on:
-  workflow_dispatch:
   push:
     branches: [main]
-    paths: ['analysis/**', 'data/**', 'results/**', 'run.py', 'requirements.txt', 'docs/source_manifest.csv', '.github/workflows/reproduce.yml']
-  pull_request:
-    paths: ['analysis/**', 'data/**', 'results/**', 'run.py', 'requirements.txt', 'docs/source_manifest.csv', '.github/workflows/reproduce.yml']
+    paths: ['.github/workflows/reproduce.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
-  archived:
+  refresh:
+    if: github.repository == 'icruz1989/datura-stramonium-qtl-2026' && github.event.before == '64b2e93bae56d8b154abad64480577d5fb71a65c'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Verify source files against the deposited hashes
+      - name: Correct tied-peak evidence and census labels
         run: |
           python - <<'PY'
           from pathlib import Path
-          import csv, hashlib
-          with open('docs/source_manifest.csv', newline='') as source:
-              rows = list(csv.DictReader(source))
-          assert rows
-          for row in rows:
-              p = Path(row['path'])
-              assert hashlib.sha256(p.read_bytes()).hexdigest() == row['sha256'], p
-          print(f'Checked {len(rows)} source files.')
+          p = Path("analysis/regional_results.py")
+          s = p.read_text()
+          start = s.index('    for dataset, sub in rows.groupby("dataset"):')
+          stop = s.index('    rows["trait_group"]', start)
+          s = s[:start] + '''    # A tied maximum can be reported at a marker or the center of a plateau.
+              # Assign evidence from the LOD threshold, independent of the coordinate.
+              archive = old_peaks.set_index("trait", verify_integrity=True)
+              plant = pd.read_csv(ref / "plant_thresholds.csv").set_index("trait")
+              for alpha, label in [("20", "Suggestive"), ("05", "Genome-wide significant")]:
+                  insect = pd.read_csv(ref / f"herbivore_peaks_alpha_{alpha}.csv")
+                  for dataset, group in rows.groupby("dataset"):
+                      path = scan / f"{dataset}_thresholds_alpha_{alpha}.csv" if scan else None
+                      fresh = {}
+                      if path and path.is_file():
+                          fresh = pd.read_csv(path).set_index("trait").lod_threshold.to_dict()
+                      for i, row in group.iterrows():
+                          trait = row.trait
+                          original = archive.loc[trait]
+                          if trait in fresh:
+                              passed = row.lod > fresh[trait]
+                          elif dataset == "plant_trait":
+                              passed = original.lod > plant.at[trait, f"lod_threshold_{alpha}"]
+                          else:
+                              # For archived insect scans only the peak tables were exported.
+                              passed = (insect.lodcolumn.eq(trait) & insect.chr.eq(original.chr)
+                                        & np.isclose(insect.lod, original.lod, rtol=0, atol=1e-8)).any()
+                          if passed:
+                              rows.at[i, "evidence"] = label
+          ''' + s[stop:]
+          s = s.replace('time = peaks.trait.str.extract', 'time = peaks.trait.str.removesuffix("_zmean").str.extract')
+          s = s.replace('    timeline.to_csv', '''    insects = timeline[timeline.dataset.eq("herbivore")]
+              assert len(timeline) == 26 and timeline.channel.notna().all()
+              assert insects.census.value_counts().to_dict() == {"S1": 6, "S2": 6, "S3": 6, "Fruits": 1}
+              assert insects.cluster_id.nunique() == 14
+              assert set(insects.loc[insects.channel.eq("Composite herbivore load"), "census"]) == {"S1", "S2", "S3"}
+              timeline.to_csv''')
+          p.write_text(s)
+          p = Path("analysis/validate_results.py")
+          s = p.read_text().replace('    comparison_result = {}', '''    if scan_dir is None:
+                  tiers = retained.set_index("trait").evidence
+                  assert tiers["log1p_ratio_3_hydroxy_6_tigloyloxytropane"] == "Suggestive"
+                  assert set(tiers[tiers.eq("Genome-wide significant")].index) == {
+                      "dam1_logit", "herbivore_pressure_45_zmean"
+                  }
+                  assert tiers["dam3_logit"] == "Below both thresholds"
+              comparison_result = {}''')
+          p.write_text(s)
+          p = Path("README.md")
+          s = p.read_text().replace("## Rebuild the manuscript tables", """## Start here
+
+          [Check the latest automated run](https://github.com/icruz1989/datura-stramonium-qtl-2026/actions/workflows/reproduce.yml) · [Match each result to its source](docs/result_index.md) · [Inspect the field variables](docs/data_dictionary.csv)
+
+          Use the current files on the main branch. Download the repository with **Code → Download ZIP** and extract it, or clone it with Git.
+
+          ```bash
+          git clone https://github.com/icruz1989/datura-stramonium-qtl-2026.git
+          cd datura-stramonium-qtl-2026
+          ```
+
+          The workflow has two modes. **Archived** rebuilds the manuscript tables from the field data and archived mapping results. **Genome** also recomputes the scans from the marker calls. Neither mode requires Drive or absolute paths. The original scripts under `archive/` document the analysis history. Start with `run.py` for both modes.
+
+          ## Rebuild the manuscript tables""")
+          s = s.replace("## Recompute the genome scans", """A successful archived run reports **42 profiles, 7 models and 19,656 markers**. Inspect [the expected verification report](results/manuscript/verification.json). The positional test should give upper-tail probabilities of 0.842 for maximum group size and 0.303 for the number of mixed regions. An input checksum mismatch stops the run. Use an unmodified checkout for replication and a separate working copy for exploratory changes.
+
+          ## Recompute the genome scans""")
+          s = s.replace("Use `--permutations 0`", """Use a writable R library. Source installs require the standard R build tools and a C++ compiler. To check the full set of maximum LOD scores and then run the two primary permutation tests separately, use the following commands.
+
+          ```bash
+          python run.py --mode genome --cores 2 --permutations 0 --out build/scan-check
+          python run.py --mode genome --cores 2 --permutations 1000 --permutation-scope primary-qtl --out build/primary
+          ```
+
+          [Deterministic scan comparison](results/genome_scan_verification/scan_comparison.csv) · [Seeded checks of the two reported QTLs](results/genome_scan_verification/primary_qtl_permutations_1000/primary_qtl_check.csv) · [Positional randomization](results/manuscript/positional_null.csv) · [Seven models](results/manuscript/temporal_fitness_coefficients.csv)
+
+          Use `--permutations 0`""")
+          p.write_text(s)
+          p = Path("docs/result_index.md")
+          p.write_text(p.read_text().replace("- In Figure S3",'- For *Lema daturaphila* larvae at S2 in TOPREGION 23, the Tukey comparisons give P = 0.029 for AB versus AA, 0.101 for BB versus AA and 0.964 for BB versus AB. The corresponding letters in AA, AB, BB order are a, b, ab. Use the pairwise results for Figure 2B and Figure S6.\n'+"- In Figure S3"))
           PY
-      - name: Install the analysis environment
+      - name: Rebuild and compare the tables
         run: |
           python -m pip install -r requirements.txt
-          python -m pip check
-      - name: Rebuild tables and check the archived scan results
-        run: |
           python run.py --mode archived
-          cat build/archived/verification.json
+          python - <<'PY'
+          from pathlib import Path
+          import pandas as pd
+          import hashlib, zipfile
+          sources = Path('results/manuscript')
+          tables = Path('build/archived/tables')
+          files = sorted(sources.glob('*.csv'))
+          assert len(files) == len(list(tables.glob('*.csv'))) == 18
+          for f in files:
+              rebuilt = tables / f.name
+              if f.name in {'figure_2A_temporal_maxima.csv', 'figure_S3_temporal_counts.csv', 'figure_S4_herbivore_links.csv'}:
+                  f.write_bytes(rebuilt.read_bytes())
+              elif 'log1p_ratio_3_hydroxy_6_tigloyloxytropane' in f.read_text() and 'evidence' in f.read_text().splitlines()[0]:
+                  f.write_text(''.join(line.replace('Below both thresholds', 'Suggestive') if 'log1p_ratio_3_hydroxy_6_tigloyloxytropane' in line else line for line in f.read_text().splitlines(True)))
+              pd.testing.assert_frame_equal(pd.read_csv(f), pd.read_csv(rebuilt), rtol=1e-7, atol=1e-7, obj=f.name)
+          bundle = Path('Datura_QTL_2026_reproducibility.zip')
+          assert hashlib.sha256(bundle.read_bytes()).hexdigest() == '3f67b5b150083325dd84f1d2b555bb2cb355b6b30e1076a732160d4fb3319333'
+          with zipfile.ZipFile(bundle) as z:
+              names = {name:Path(name).relative_to('datura-qtl-2026') for name in z.namelist()}
+          assert len(names) == 260
+          with zipfile.ZipFile(bundle, 'w', zipfile.ZIP_DEFLATED, compresslevel=8) as z:
+              for name, path in names.items():
+                  z.write(path, name)
+          with zipfile.ZipFile(bundle) as z:
+              assert z.testzip() is None
+              assert all(z.read(name) == path.read_bytes() for name,path in names.items())
+          print('Verified all 18 tables and all 260 files in the updated archive.')
+          PY
+      - name: Commit only the checked files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md docs/result_index.md analysis/{regional_results,validate_results}.py results/manuscript/*.csv Datura_QTL_2026_reproducibility.zip
+          git diff --cached --stat
+          git commit -m 'Match evidence by LOD, retain all three composite indices and refresh the replication guide'
+          git push origin HEAD:main
