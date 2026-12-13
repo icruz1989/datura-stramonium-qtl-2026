@@ -82,6 +82,13 @@ def verify(project, results, inputs, analysis_dir, scan_dir):
     # A near-tied maximum can move within its region in a fresh scan.
     assert discrepancy < (0.035 if scan_dir else 5e-9)
 
+    if scan_dir is None:
+        tiers = retained.set_index("trait").evidence
+        assert tiers["log1p_ratio_3_hydroxy_6_tigloyloxytropane"] == "Suggestive"
+        assert set(tiers[tiers.eq("Genome-wide significant")].index) == {
+            "dam1_logit", "herbivore_pressure_45_zmean"
+        }
+        assert tiers["dam3_logit"] == "Below both thresholds"
     comparison_result = {}
     if scan_dir:
         regenerated = pd.read_csv(scan_dir / "top_lod_regions.csv")

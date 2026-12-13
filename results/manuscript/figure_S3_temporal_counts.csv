@@ -9,11 +9,12 @@ Herbivores,TOPREGION_1,S3,1,False
 Herbivores,TOPREGION_11,S2,1,False
 Herbivores,TOPREGION_16,S1,1,False
 Herbivores,TOPREGION_18,S2,1,False
+Herbivores,TOPREGION_19,S1,1,False
 Herbivores,TOPREGION_20,S1,2,False
 Herbivores,TOPREGION_21,S1,1,True
 Herbivores,TOPREGION_22,S1,1,False
-Herbivores,TOPREGION_23,S2,1,False
+Herbivores,TOPREGION_23,S2,2,False
 Herbivores,TOPREGION_3,S2,1,False
 Herbivores,TOPREGION_5,S3,2,False
-Herbivores,TOPREGION_6,S3,2,True
+Herbivores,TOPREGION_6,S3,3,True
 Herbivores,TOPREGION_8,S2,1,False

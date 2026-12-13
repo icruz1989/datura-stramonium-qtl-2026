@@ -27,7 +27,7 @@ TOPREGION_23,herbivore,herbivore_pressure_30_zmean,8,84.122,1.77393331369796,her
 TOPREGION_23,plant_trait,dam1_logit,8,93.266,3.96438595070077,damage,Genome-wide significant,Damage,True,84.122,94.246,2
 TOPREGION_23,plant_trait,r1_logit,8,93.266,3.96438595070077,resistance,Genome-wide significant,Resistance,False,84.122,94.246,2
 TOPREGION_23,herbivore,log1p_larva_ld_30,8,94.246,1.67893137964728,herbivore_pressure,Below both thresholds,Herbivores,True,84.122,94.246,2
-TOPREGION_3,plant_trait,log1p_ratio_3_hydroxy_6_tigloyloxytropane,10,133.655,2.85662243170498,chemistry,Below both thresholds,Chemistry,True,133.655,136.0,2
+TOPREGION_3,plant_trait,log1p_ratio_3_hydroxy_6_tigloyloxytropane,10,133.655,2.85662243170498,chemistry,Suggestive,Chemistry,True,133.655,136.0,2
 TOPREGION_3,plant_trait,log1p_Ratio_anisodamine,10,135.0,2.48911684849964,chemistry,Below both thresholds,Chemistry,True,133.655,136.0,2
 TOPREGION_3,herbivore,log1p_cluster_ld_30,10,136.0,1.57104192200376,herbivore_pressure,Below both thresholds,Herbivores,True,133.655,136.0,2
 TOPREGION_4,plant_trait,wi_fitness_log1p,11,4.007,2.04676099308097,fitness,Below both thresholds,Fitness,False,4.007,17.246,1

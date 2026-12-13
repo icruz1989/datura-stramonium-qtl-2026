@@ -46,25 +46,30 @@ def build_class_key(peaks, original):
 def mark_evidence(peaks, old_peaks, ref, scan):
     rows = peaks.copy()
     rows["evidence"] = "Below both thresholds"
-    for dataset, sub in rows.groupby("dataset"):
-        prefix = "plant" if dataset == "plant_trait" else "herbivore"
-        for alpha, label in [(20,"Suggestive"), (5,"Genome-wide significant")]:
-            filename = scan / f"{dataset}_peaks_alpha_{alpha:02d}.csv" if scan else None
-            threshold_file = scan / f"{dataset}_thresholds_alpha_{alpha:02d}.csv" if scan else None
-            fresh = filename is not None and filename.is_file() and threshold_file.is_file()
-            fresh_traits = set(pd.read_csv(threshold_file).trait) if fresh else set()
-            original = old_peaks[old_peaks.dataset.eq(dataset)].set_index("trait")
-            archive_candidates = sub.loc[~sub.trait.isin(fresh_traits)].assign(
-                pos_cm=sub.trait.map(original.pos_cm), chr=sub.trait.map(original.chr))
-            archive_hits = pd.read_csv(ref / f"{prefix}_peaks_alpha_{alpha:02d}.csv")
-            comparisons = [(archive_candidates, archive_hits)]
-            if fresh and filename.stat().st_size:
-                comparisons.append((sub.loc[sub.trait.isin(fresh_traits)], pd.read_csv(filename)))
-            for candidates, hits in comparisons:
-                for record in hits.itertuples(index=False):
-                    is_peak = (candidates.trait.eq(record.lodcolumn) & candidates.chr.eq(int(record.chr))
-                               & np.isclose(candidates.pos_cm, record.pos, rtol=0, atol=1e-6))
-                    rows.loc[candidates.index[is_peak], "evidence"] = label
+    # A tied maximum can be reported at a marker or the center of a plateau.
+    # Assign evidence from the LOD threshold, independent of the coordinate.
+    archive = old_peaks.set_index("trait", verify_integrity=True)
+    plant = pd.read_csv(ref / "plant_thresholds.csv").set_index("trait")
+    for alpha, label in [("20", "Suggestive"), ("05", "Genome-wide significant")]:
+        insect = pd.read_csv(ref / f"herbivore_peaks_alpha_{alpha}.csv")
+        for dataset, group in rows.groupby("dataset"):
+            path = scan / f"{dataset}_thresholds_alpha_{alpha}.csv" if scan else None
+            fresh = {}
+            if path and path.is_file():
+                fresh = pd.read_csv(path).set_index("trait").lod_threshold.to_dict()
+            for i, row in group.iterrows():
+                trait = row.trait
+                original = archive.loc[trait]
+                if trait in fresh:
+                    passed = row.lod > fresh[trait]
+                elif dataset == "plant_trait":
+                    passed = original.lod > plant.at[trait, f"lod_threshold_{alpha}"]
+                else:
+                    # For archived insect scans only the peak tables were exported.
+                    passed = (insect.lodcolumn.eq(trait) & insect.chr.eq(original.chr)
+                              & np.isclose(insect.lod, original.lod, rtol=0, atol=1e-8)).any()
+                if passed:
+                    rows.at[i, "evidence"] = label
     rows["trait_group"] = [broad_class(row) for row in rows.itertuples()]
     rows["retained_profile"] = (rows.trait_class != "resistance") & (rows.trait != "wi_fitness_log1p")
     return rows
@@ -208,7 +213,7 @@ def write_peak_tables(peaks, out_dir):
     peaks["position_band_end_cm"] = peaks.groupby("cluster_id").pos_cm.transform("max")
     peaks["n_datasets_in_region"] = peaks.groupby("cluster_id").dataset.transform("nunique")
     peaks.to_csv(out_dir / "figure_1_and_S2_maxima.csv", index=False)
-    time = peaks.trait.str.extract(r"_(15|30|45)$")[0]
+    time = peaks.trait.str.removesuffix("_zmean").str.extract(r"_(15|30|45)$")[0]
     damage_census = peaks.trait.str.extract(r"^dam([1-5])_logit$")[0]
     census = time.map({"15":"S1","30":"S2","45":"S3"}).fillna("S" + damage_census)
     census = census.fillna(peaks.trait.map({"damage_AUC_logit":"AUC","damage_slope":"Slope","log1p_adult_ts_fruits":"Fruits"}))
@@ -224,6 +229,11 @@ def write_peak_tables(peaks, out_dir):
     peaks["channel"] = base.map(channel)
     peaks.loc[peaks.trait_class.eq("damage"),"channel"] = "Foliar damage"
     timeline = peaks[peaks.census.notna()].copy()
+    insects = timeline[timeline.dataset.eq("herbivore")]
+    assert len(timeline) == 26 and timeline.channel.notna().all()
+    assert insects.census.value_counts().to_dict() == {"S1": 6, "S2": 6, "S3": 6, "Fruits": 1}
+    assert insects.cluster_id.nunique() == 14
+    assert set(insects.loc[insects.channel.eq("Composite herbivore load"), "census"]) == {"S1", "S2", "S3"}
     timeline.to_csv(out_dir / "figure_2A_temporal_maxima.csv", index=False)
     panel = timeline[~timeline.census.isin(["Fruits","Slope"])].copy()
     panel["supported"] = panel.evidence.ne("Below both thresholds")

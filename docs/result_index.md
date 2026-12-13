@@ -19,6 +19,7 @@ The files below are written under `build/<mode>/tables/`. The checked archived-m
 
 - The fruit observation is *Trichobaris soror* larvae. Use this label in Figure 1B and in the fruit column or heading of Figure 2A.
 - Figure 3A–B uses the TOPREGION 12 relative-fitness profile in the corrected numerical output. Its fitness bar contains one TIC-dominant and one overdominant profile. There are 42 profiles in B and 41 estimable profiles in A. The author archive already contains a corrected draft with this assignment. [Figure3_revised_TOPREGION12.pdf](../archive/figures/revision-assets/Figure3_revised_TOPREGION12.pdf)
+- For *Lema daturaphila* larvae at S2 in TOPREGION 23, the Tukey comparisons give P = 0.029 for AB versus AA, 0.101 for BB versus AA and 0.964 for BB versus AB. The corresponding letters in AA, AB, BB order are a, b, ab. Use the pairwise results for Figure 2B and Figure S6.
 - In Figure S3, the S3 damage maximum has LOD 1.51 and falls below both archived cutoffs. Its cell should lack a dagger. The regenerated count table gives the evidence for all cells.
 
 The figure archive also contains older design sources. Use the files explicitly mapped to the manuscript in the table above when finalizing the graphics. Archived original scripts retain their exploratory and plotting settings for provenance. The main workflow uses `run.py` and the `analysis/` files.

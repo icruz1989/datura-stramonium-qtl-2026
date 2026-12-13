@@ -3,14 +3,17 @@ TOPREGION_1,1,E. parvula adults
 TOPREGION_11,3,L. daturaphila adults
 TOPREGION_16,6,E. parvula adults
 TOPREGION_18,7,E. parvula adults
+TOPREGION_19,7,Composite herbivore load
 TOPREGION_20,7,T. soror adults
 TOPREGION_20,7,L. daturaphila adults
 TOPREGION_21,7,L. daturaphila larvae
 TOPREGION_22,8,L. daturaphila egg clusters
+TOPREGION_23,8,Composite herbivore load
 TOPREGION_23,8,L. daturaphila larvae
 TOPREGION_3,10,L. daturaphila egg clusters
 TOPREGION_5,11,L. daturaphila larvae
 TOPREGION_5,11,L. daturaphila adults
+TOPREGION_6,11,Composite herbivore load
 TOPREGION_6,11,L. daturaphila egg clusters
 TOPREGION_6,11,T. soror adults
 TOPREGION_7,12,T. soror larvae in fruits
